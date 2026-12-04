@@ -43,7 +43,7 @@ nightly:
     paths:
       - .cache/
   before_script:
-    - dnf install -y git gtk4 gtksourceview5 libadwaita python3-cairo python3-gobject-base uv
+    - dnf install -y gettext git gtk4 gtksourceview5 libadwaita python3-cairo python3-gobject-base uv
     - uv venv --system-site-packages
     - uv pip install --group dev
 
