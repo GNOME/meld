@@ -2629,7 +2629,7 @@ class FileDiff(Gtk.Box, MeldDoc):
         buffer = self.textbuffer[pane]
         view = self.textview[pane]
 
-        clipboard = view.get_clipboard(Gdk.SELECTION_CLIPBOARD)
+        clipboard = view.get_clipboard()
         buffer.cut_clipboard(clipboard, view.get_editable())
         view.scroll_to_mark(buffer.get_insert(), 0.1, False, 0, 0)
 
@@ -2638,7 +2638,7 @@ class FileDiff(Gtk.Box, MeldDoc):
         buffer = self.textbuffer[pane]
         view = self.textview[pane]
 
-        clipboard = view.get_clipboard(Gdk.SELECTION_CLIPBOARD)
+        clipboard = view.get_clipboard()
         buffer.copy_clipboard(clipboard)
 
     @with_focused_pane
@@ -2646,7 +2646,7 @@ class FileDiff(Gtk.Box, MeldDoc):
         buffer = self.textbuffer[pane]
         view = self.textview[pane]
 
-        clipboard = view.get_clipboard(Gdk.SELECTION_CLIPBOARD)
+        clipboard = view.get_clipboard()
         buffer.paste_clipboard(clipboard, None, view.get_editable())
         view.scroll_to_mark(buffer.get_insert(), 0.1, False, 0, 0)
 
