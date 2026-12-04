@@ -396,7 +396,9 @@ class TreeViewChunkMap(ChunkMap):
     def chunk_coords_by_tag(self):
         def recurse_tree_states(rowiter):
             row_states.append(model.get_state(rowiter.iter, self.treeview_idx))
-            if self.treeview.row_expanded(rowiter.path):
+            if model.iter_has_child(rowiter.iter) and self.treeview.row_expanded(
+                rowiter.path
+            ):
                 for row in rowiter.iterchildren():
                     recurse_tree_states(row)
 
