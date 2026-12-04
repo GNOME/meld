@@ -51,6 +51,7 @@ lint:
   extends: .pythonchecks
   script:
     - uv run --no-sync pre-commit run --all-files --show-diff-on-failure
+    - xgettext --files-from po/POTFILES.in --directory . --from-code utf-8 --add-comments --from-code=UTF-8 --add-comments --keyword=_ --keyword=N_ --keyword=C_:1c,2 --keyword=NC_:1c,2
 
 pytest:
   extends: .pythonchecks
