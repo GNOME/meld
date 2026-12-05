@@ -2112,7 +2112,7 @@ class FileDiff(Gtk.Box, MeldDoc):
         duplicate_file = None
         seen_file_ids = []
         for tb in self.textbuffer:
-            if not tb.data.gfile:
+            if not tb.data.gfile or tb.data.file_id is None:
                 continue
             if tb.data.file_id in seen_file_ids:
                 duplicate_file = tb.data.label
