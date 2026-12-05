@@ -7,8 +7,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: meld main\n"
 "Report-Msgid-Bugs-To: https://gitlab.gnome.org/GNOME/meld/issues\n"
-"POT-Creation-Date: 2026-10-18 04:04+0000\n"
-"PO-Revision-Date: 2026-11-06 21:45+0500\n"
+"POT-Creation-Date: 2026-12-05 00:20+0000\n"
+"PO-Revision-Date: 2026-12-05 23:09+0500\n"
 "Last-Translator: Baurzhan Muftakhidinov <baurthefirst@gmail.com>\n"
 "Language-Team: Kazakh <kk_KZ@googlegroups.com>\n"
 "Language: kk\n"
@@ -106,7 +106,7 @@ msgstr ""
 "Егер true болса, кез келген жаңа шегініс табуляция орнына бос орындарды "
 "пайдаланады."
 
-#: data/org.gnome.Meld.gschema.xml:89 meld/resources/ui/statusbar-menu.ui:5
+#: data/org.gnome.Meld.gschema.xml:89 meld/resources/ui/appwindow.ui:313
 msgid "Show line numbers"
 msgstr "Жол нөмірлерін көрсету"
 
@@ -158,7 +158,7 @@ msgstr ""
 "Файлдарды салыстыру кезінде жолдар осы баптауға сәйкес тасымалданады: мүлдем "
 "емес ('none'), кез келген таңбада ('char') немесе тек сөз соңында ('word')."
 
-#: data/org.gnome.Meld.gschema.xml:122 meld/resources/ui/statusbar-menu.ui:13
+#: data/org.gnome.Meld.gschema.xml:122 meld/resources/ui/appwindow.ui:321
 msgid "Highlight current line"
 msgstr "Ағымдағы жолды ерекшелеу"
 
@@ -565,328 +565,308 @@ msgstr ""
 msgid "Kai Willadsen"
 msgstr "Kai Willadsen"
 
-#: meld/resources/gtk/help-overlay.ui:14
-msgctxt "shortcut window"
-msgid "Windows and Tabs"
-msgstr "Терезелер мен беттер"
-
-#: meld/resources/gtk/help-overlay.ui:19
-msgctxt "shortcut window"
-msgid "New comparison"
-msgstr "Жаңа салыстыру"
-
-#: meld/resources/gtk/help-overlay.ui:26
-msgctxt "shortcut window"
-msgid "Close a comparison"
-msgstr "Салыстыруды жабу"
-
-#: meld/resources/gtk/help-overlay.ui:33
-msgctxt "shortcut window"
-msgid "Quit Meld"
-msgstr "Meld бағдарламасынан шығу"
-
-#: meld/resources/gtk/help-overlay.ui:41
+#: meld/resources/shortcuts-dialog.ui:9
 msgctxt "shortcut window"
 msgid "General"
 msgstr "Жалпы"
 
-#: meld/resources/gtk/help-overlay.ui:46
+#: meld/resources/shortcuts-dialog.ui:13
+msgctxt "shortcut window"
+msgid "New comparison"
+msgstr "Жаңа салыстыру"
+
+#: meld/resources/shortcuts-dialog.ui:19
+msgctxt "shortcut window"
+msgid "Close a comparison"
+msgstr "Салыстыруды жабу"
+
+#: meld/resources/shortcuts-dialog.ui:25
+msgctxt "shortcut window"
+msgid "Quit Meld"
+msgstr "Meld бағдарламасынан шығу"
+
+#: meld/resources/shortcuts-dialog.ui:35
 msgctxt "shortcut window"
 msgid "Show help"
 msgstr "Көмекті көрсету"
 
-#: meld/resources/gtk/help-overlay.ui:53
+#: meld/resources/shortcuts-dialog.ui:41
 msgctxt "shortcut window"
 msgid "Show preferences"
 msgstr "Баптауларды көрсету"
 
-#: meld/resources/gtk/help-overlay.ui:60
+#: meld/resources/shortcuts-dialog.ui:47
 msgctxt "shortcut window"
 msgid "Keyboard shortcuts"
 msgstr "Пернетақта жарлықтары"
 
-#: meld/resources/gtk/help-overlay.ui:68
+#: meld/resources/shortcuts-dialog.ui:54
 msgctxt "shortcut window"
 msgid "Open menu"
 msgstr "Мәзірді ашу"
 
-#: meld/resources/gtk/help-overlay.ui:75
+#: meld/resources/shortcuts-dialog.ui:60
 msgctxt "shortcut window"
 msgid "Fullscreen"
 msgstr "Толық экран"
 
-#: meld/resources/gtk/help-overlay.ui:84
-msgctxt "shortcut window"
-msgid "Common Actions"
-msgstr "Жалпы әрекеттер"
-
-#: meld/resources/gtk/help-overlay.ui:89
+#: meld/resources/shortcuts-dialog.ui:70
 msgctxt "shortcut window"
 msgid "Stop the current action"
 msgstr "Ағымдағы әрекетті тоқтату"
 
-#: meld/resources/gtk/help-overlay.ui:96
+#: meld/resources/shortcuts-dialog.ui:76
 msgctxt "shortcut window"
 msgid "Refresh comparison"
 msgstr "Салыстыруды жаңарту"
 
-#: meld/resources/gtk/help-overlay.ui:103
+#: meld/resources/shortcuts-dialog.ui:82
 msgctxt "shortcut window"
 msgid "Open externally"
 msgstr "Сыртқы қолданбада ашу"
 
-#: meld/resources/gtk/help-overlay.ui:111
-msgctxt "shortcut window"
-msgid "Panes"
-msgstr "Панельдер"
-
-#: meld/resources/gtk/help-overlay.ui:116
-msgctxt "shortcut window"
-msgid "Previous comparison pane"
-msgstr "Алдыңғы салыстыру панелі"
-
-#: meld/resources/gtk/help-overlay.ui:123
-msgctxt "shortcut window"
-msgid "Next comparison pane"
-msgstr "Келесі салыстыру панелі"
-
-#: meld/resources/gtk/help-overlay.ui:130
-msgctxt "shortcut window"
-msgid "Swap left and right panes"
-msgstr "Сол және оң жақ панельдерді ауыстыру"
-
-#: meld/resources/gtk/help-overlay.ui:139
-msgctxt "shortcut window"
-msgid "Changes"
-msgstr "Өзгерістер"
-
-#: meld/resources/gtk/help-overlay.ui:144
-msgctxt "shortcut window"
-msgid "Go to previous change"
-msgstr "Алдыңғы өзгеріске өту"
-
-#: meld/resources/gtk/help-overlay.ui:151
-msgctxt "shortcut window"
-msgid "Go to next change"
-msgstr "Келесі өзгеріске өту"
-
-#: meld/resources/gtk/help-overlay.ui:160
-msgctxt "shortcut window"
-msgid "Tabs"
-msgstr "Беттер"
-
-#: meld/resources/gtk/help-overlay.ui:165
+#: meld/resources/shortcuts-dialog.ui:92
 msgctxt "shortcut window"
 msgid "Go to previous tab"
 msgstr "Алдыңғы бетке өту"
 
-#: meld/resources/gtk/help-overlay.ui:172
+#: meld/resources/shortcuts-dialog.ui:98
 msgctxt "shortcut window"
 msgid "Go to next tab"
 msgstr "Келесі бетке өту"
 
-#: meld/resources/gtk/help-overlay.ui:179
+#: meld/resources/shortcuts-dialog.ui:104
 msgctxt "shortcut window"
 msgid "Switch to tab"
 msgstr "Бетке ауысу"
 
-#: meld/resources/gtk/help-overlay.ui:186
+#: meld/resources/shortcuts-dialog.ui:110
 msgctxt "shortcut window"
 msgid "Move tab left"
 msgstr "Бетті солға жылжыту"
 
-#: meld/resources/gtk/help-overlay.ui:193
+#: meld/resources/shortcuts-dialog.ui:116
 msgctxt "shortcut window"
 msgid "Move tab right"
 msgstr "Бетті оңға жылжыту"
 
-#: meld/resources/gtk/help-overlay.ui:202
+#: meld/resources/shortcuts-dialog.ui:126
+msgctxt "shortcut window"
+msgid "Previous comparison pane"
+msgstr "Алдыңғы салыстыру панелі"
+
+#: meld/resources/shortcuts-dialog.ui:132
+msgctxt "shortcut window"
+msgid "Next comparison pane"
+msgstr "Келесі салыстыру панелі"
+
+#: meld/resources/shortcuts-dialog.ui:138
+msgctxt "shortcut window"
+msgid "Swap left and right panes"
+msgstr "Сол және оң жақ панельдерді ауыстыру"
+
+#: meld/resources/shortcuts-dialog.ui:145
+msgctxt "shortcut window"
+msgid "Changes"
+msgstr "Өзгерістер"
+
+#: meld/resources/shortcuts-dialog.ui:149
+msgctxt "shortcut window"
+msgid "Go to previous change"
+msgstr "Алдыңғы өзгеріске өту"
+
+#: meld/resources/shortcuts-dialog.ui:155
+msgctxt "shortcut window"
+msgid "Go to next change"
+msgstr "Келесі өзгеріске өту"
+
+#: meld/resources/shortcuts-dialog.ui:162
 msgctxt "shortcut window"
 msgid "Editing"
 msgstr "Түзету"
 
-#: meld/resources/gtk/help-overlay.ui:207
+#: meld/resources/shortcuts-dialog.ui:166
 msgctxt "shortcut window"
 msgid "Undo"
 msgstr "Болдырмау"
 
-#: meld/resources/gtk/help-overlay.ui:214
+#: meld/resources/shortcuts-dialog.ui:172
 msgctxt "shortcut window"
 msgid "Redo"
 msgstr "Қайталау"
 
-#: meld/resources/gtk/help-overlay.ui:221
+#: meld/resources/shortcuts-dialog.ui:178
 msgctxt "shortcut window"
 msgid "Cut"
 msgstr "Қиып алу"
 
-#: meld/resources/gtk/help-overlay.ui:228
+#: meld/resources/shortcuts-dialog.ui:184
 msgctxt "shortcut window"
 msgid "Copy"
 msgstr "Көшіру"
 
-#: meld/resources/gtk/help-overlay.ui:235
+#: meld/resources/shortcuts-dialog.ui:190
 msgctxt "shortcut window"
 msgid "Paste"
 msgstr "Кірістіру"
 
-#: meld/resources/gtk/help-overlay.ui:242
+#: meld/resources/shortcuts-dialog.ui:196
 msgctxt "shortcut window"
 msgid "Find"
 msgstr "Табу"
 
-#: meld/resources/gtk/help-overlay.ui:249
+#: meld/resources/shortcuts-dialog.ui:202
 msgctxt "shortcut window"
 msgid "Find Next"
 msgstr "Келесісін табу"
 
-#: meld/resources/gtk/help-overlay.ui:256
+#: meld/resources/shortcuts-dialog.ui:208
 msgctxt "shortcut window"
 msgid "Find Previous"
 msgstr "Алдыңғысын табу"
 
-#: meld/resources/gtk/help-overlay.ui:263
+#: meld/resources/shortcuts-dialog.ui:214
 msgctxt "shortcut window"
 msgid "Replace"
 msgstr "Алмастыру"
 
-#: meld/resources/gtk/help-overlay.ui:270
+#: meld/resources/shortcuts-dialog.ui:220
 msgctxt "shortcut window"
 msgid "Go to line"
 msgstr "Жолға өту"
 
-#: meld/resources/gtk/help-overlay.ui:279
+#: meld/resources/shortcuts-dialog.ui:227
 msgctxt "shortcut window"
 msgid "File comparison"
 msgstr "Файлдарды салыстыру"
 
-#: meld/resources/gtk/help-overlay.ui:284
+#: meld/resources/shortcuts-dialog.ui:231
 msgctxt "shortcut window"
 msgid "Save current file"
 msgstr "Ағымдағы файлды сақтау"
 
-#: meld/resources/gtk/help-overlay.ui:291
+#: meld/resources/shortcuts-dialog.ui:237
 msgctxt "shortcut window"
 msgid "Save current file to new path"
 msgstr "Ағымдағы файлды жаңа жолға сақтау"
 
-#: meld/resources/gtk/help-overlay.ui:298
+#: meld/resources/shortcuts-dialog.ui:243
 msgctxt "shortcut window"
 msgid "Save all files in comparison"
 msgstr "Салыстырудағы барлық файлдарды сақтау"
 
-#: meld/resources/gtk/help-overlay.ui:305
+#: meld/resources/shortcuts-dialog.ui:249
 msgctxt "shortcut window"
 msgid "Previous conflict"
 msgstr "Алдыңғы қақтығыс"
 
-#: meld/resources/gtk/help-overlay.ui:312
+#: meld/resources/shortcuts-dialog.ui:255
 msgctxt "shortcut window"
 msgid "Next conflict"
 msgstr "Келесі қақтығыс"
 
-#: meld/resources/gtk/help-overlay.ui:319
+#: meld/resources/shortcuts-dialog.ui:261
 msgctxt "shortcut window"
 msgid "Push change to left"
 msgstr "Өзгерісті солға итеру"
 
-#: meld/resources/gtk/help-overlay.ui:326
+#: meld/resources/shortcuts-dialog.ui:267
 msgctxt "shortcut window"
 msgid "Push change to right"
 msgstr "Өзгерісті оңға итеру"
 
-#: meld/resources/gtk/help-overlay.ui:333
+#: meld/resources/shortcuts-dialog.ui:273
 msgctxt "shortcut window"
 msgid "Pull change from left"
 msgstr "Өзгерісті солдан тарту"
 
-#: meld/resources/gtk/help-overlay.ui:340
+#: meld/resources/shortcuts-dialog.ui:279
 msgctxt "shortcut window"
 msgid "Pull change from right"
 msgstr "Өзгерісті оңнан тарту"
 
-#: meld/resources/gtk/help-overlay.ui:347
+#: meld/resources/shortcuts-dialog.ui:285
 msgctxt "shortcut window"
 msgid "Copy change above left"
 msgstr "Өзгерісті сол жақтың үстіне көшіру"
 
-#: meld/resources/gtk/help-overlay.ui:354
+#: meld/resources/shortcuts-dialog.ui:291
 msgctxt "shortcut window"
 msgid "Copy change below left"
 msgstr "Өзгерісті сол жақтың астына көшіру"
 
-#: meld/resources/gtk/help-overlay.ui:361
+#: meld/resources/shortcuts-dialog.ui:297
 msgctxt "shortcut window"
 msgid "Copy change above right"
 msgstr "Өзгерісті оң жақтың үстіне көшіру"
 
-#: meld/resources/gtk/help-overlay.ui:368
+#: meld/resources/shortcuts-dialog.ui:303
 msgctxt "shortcut window"
 msgid "Copy change below right"
 msgstr "Өзгерісті оң жақтың астына көшіру"
 
-#: meld/resources/gtk/help-overlay.ui:375
-#: meld/resources/gtk/help-overlay.ui:431
+#: meld/resources/shortcuts-dialog.ui:309
+#: meld/resources/shortcuts-dialog.ui:360
 msgctxt "shortcut window"
 msgid "Delete change"
 msgstr "Өзгерісті өшіру"
 
-#: meld/resources/gtk/help-overlay.ui:382
+#: meld/resources/shortcuts-dialog.ui:315
 msgctxt "shortcut window"
 msgid "Show overview map"
 msgstr "Шолу картасын көрсету"
 
-#: meld/resources/gtk/help-overlay.ui:389
+#: meld/resources/shortcuts-dialog.ui:325
 msgctxt "shortcut window"
 msgid "Zoom in"
 msgstr "Үлкейту"
 
-#: meld/resources/gtk/help-overlay.ui:396
+#: meld/resources/shortcuts-dialog.ui:331
 msgctxt "shortcut window"
 msgid "Zoom out"
 msgstr "Кішірейту"
 
-#: meld/resources/gtk/help-overlay.ui:403
+#: meld/resources/shortcuts-dialog.ui:337
 msgctxt "shortcut window"
 msgid "Reset zoom"
 msgstr "Масштабты тастау"
 
-#: meld/resources/gtk/help-overlay.ui:412
+#: meld/resources/shortcuts-dialog.ui:344
 msgctxt "shortcut window"
 msgid "Folder comparison"
 msgstr "Бумаларды салыстыру"
 
-#: meld/resources/gtk/help-overlay.ui:417
+#: meld/resources/shortcuts-dialog.ui:348
 msgctxt "shortcut window"
 msgid "Copy to left"
 msgstr "Солға көшіру"
 
-#: meld/resources/gtk/help-overlay.ui:424
+#: meld/resources/shortcuts-dialog.ui:354
 msgctxt "shortcut window"
 msgid "Copy to right"
 msgstr "Оңға көшіру"
 
-#: meld/resources/gtk/help-overlay.ui:438
+#: meld/resources/shortcuts-dialog.ui:366
 msgctxt "shortcut window"
 msgid "Expand the current folder"
 msgstr "Ағымдағы буманы кеңейту"
 
-#: meld/resources/gtk/help-overlay.ui:445
+#: meld/resources/shortcuts-dialog.ui:372
 msgctxt "shortcut window"
 msgid "Collapse the current folder"
 msgstr "Ағымдағы буманы жиыру"
 
-#: meld/resources/gtk/help-overlay.ui:454
+#: meld/resources/shortcuts-dialog.ui:379
 msgctxt "shortcut window"
-msgid "Version control comparison"
-msgstr "Нұсқаны басқару салыстыруы"
+msgid "Version control"
+msgstr "Нұсқаларды басқару"
 
-#: meld/resources/gtk/help-overlay.ui:459
+#: meld/resources/shortcuts-dialog.ui:383
 msgctxt "shortcut window"
 msgid "Commit to version control"
 msgstr "Нұсқаны басқаруға коммит жасау"
 
-#: meld/resources/gtk/help-overlay.ui:466
+#: meld/resources/shortcuts-dialog.ui:389
 msgctxt "shortcut window"
 msgid "Show/hide console output"
 msgstr "Консоль шығысын көрсету/жасыру"
@@ -927,148 +907,160 @@ msgstr "Файл сүзгілері"
 msgid "Text Filters"
 msgstr "Мәтін сүзгілері"
 
-#: meld/resources/ui/appwindow.ui:171
+#: meld/resources/ui/appwindow.ui:121
+msgid "Display"
+msgstr "Көрсету"
+
+#: meld/resources/ui/appwindow.ui:177
 msgid "Save As…"
 msgstr "Қалайша сақтау…"
 
-#: meld/resources/ui/appwindow.ui:175
+#: meld/resources/ui/appwindow.ui:181
 msgid "Save A_ll"
 msgstr "Барлығын сақтау"
 
-#: meld/resources/ui/appwindow.ui:179
+#: meld/resources/ui/appwindow.ui:185
 msgid "Revert Files…"
 msgstr "Файлдарды қалпына келтіру…"
 
-#: meld/resources/ui/appwindow.ui:183 meld/resources/ui/dirdiff.ui:431
+#: meld/resources/ui/appwindow.ui:189 meld/resources/ui/dirdiff.ui:431
 msgid "_Open Externally"
 msgstr "_Сыртқы қолданбада ашу"
 
-#: meld/resources/ui/appwindow.ui:190
+#: meld/resources/ui/appwindow.ui:196
 msgid "Refresh Comparison"
 msgstr "Салыстыруды жаңарту"
 
-#: meld/resources/ui/appwindow.ui:197
+#: meld/resources/ui/appwindow.ui:203
 msgid "_Find…"
 msgstr "_Табу…"
 
-#: meld/resources/ui/appwindow.ui:201
+#: meld/resources/ui/appwindow.ui:207
 msgid "_Replace…"
 msgstr "_Алмастыру…"
 
-#: meld/resources/ui/appwindow.ui:207
+#: meld/resources/ui/appwindow.ui:213
 msgid "_View"
 msgstr "Тү_рі"
 
-#: meld/resources/ui/appwindow.ui:211
+#: meld/resources/ui/appwindow.ui:217
 msgid "Fullscreen"
 msgstr "Толық экран"
 
-#: meld/resources/ui/appwindow.ui:215
+#: meld/resources/ui/appwindow.ui:221
 msgid "Overview Map"
 msgstr "Шолу картасы"
 
-#: meld/resources/ui/appwindow.ui:219
+#: meld/resources/ui/appwindow.ui:225
 msgid "Version Control Console"
 msgstr "Нұсқаны басқару консолі"
 
-#: meld/resources/ui/appwindow.ui:223
+#: meld/resources/ui/appwindow.ui:229
 msgid "Lock Scrolling"
 msgstr "Айналдыруды құлыптау"
 
-#: meld/resources/ui/appwindow.ui:230
+#: meld/resources/ui/appwindow.ui:236
 msgid "Zoom In"
 msgstr "Үлкейту"
 
-#: meld/resources/ui/appwindow.ui:234
+#: meld/resources/ui/appwindow.ui:240
 msgid "Zoom Out"
 msgstr "Кішірейту"
 
-#: meld/resources/ui/appwindow.ui:238
+#: meld/resources/ui/appwindow.ui:244
 msgid "Reset Zoom"
 msgstr "Масштабты тастау"
 
-#: meld/resources/ui/appwindow.ui:245
+#: meld/resources/ui/appwindow.ui:251
 msgid "Swap Panes"
 msgstr "Панельдерді ауыстыру"
 
-#: meld/resources/ui/appwindow.ui:251
+#: meld/resources/ui/appwindow.ui:257
 msgid "_Comparison"
 msgstr "_Салыстыру"
 
-#: meld/resources/ui/appwindow.ui:253
+#: meld/resources/ui/appwindow.ui:259
 msgid "_Stop"
 msgstr "_Тоқтату"
 
-#: meld/resources/ui/appwindow.ui:259
+#: meld/resources/ui/appwindow.ui:265
 msgid "Merge All from _Left"
 msgstr "Барлығын _сол жақтан біріктіру"
 
-#: meld/resources/ui/appwindow.ui:263
+#: meld/resources/ui/appwindow.ui:269
 msgid "Merge All from _Right"
 msgstr "Барлығын _оң жақтан біріктіру"
 
-#: meld/resources/ui/appwindow.ui:267
+#: meld/resources/ui/appwindow.ui:273
 msgid "Merge _All"
 msgstr "Барлығын _біріктіру"
 
-#: meld/resources/ui/appwindow.ui:274
+#: meld/resources/ui/appwindow.ui:280
 msgid "Format as _Patch…"
 msgstr "_Патч ретінде пішімдеу…"
 
-#: meld/resources/ui/appwindow.ui:283
+#: meld/resources/ui/appwindow.ui:289
 msgid "_Preferences"
 msgstr "_Баптаулар"
 
-#: meld/resources/ui/appwindow.ui:287
+#: meld/resources/ui/appwindow.ui:293
 msgid "Keyboard Shortcuts"
 msgstr "Пернетақта жарлықтары"
 
-#: meld/resources/ui/appwindow.ui:291
+#: meld/resources/ui/appwindow.ui:297
 msgid "_Help"
 msgstr "_Көмек"
 
-#: meld/resources/ui/appwindow.ui:295
+#: meld/resources/ui/appwindow.ui:301
 msgid "_About Meld"
 msgstr "Meld _туралы"
 
-#: meld/resources/ui/appwindow.ui:308
+#: meld/resources/ui/appwindow.ui:317 meld/resources/ui/preferences.ui:123
+msgid "Show whitespace"
+msgstr "Бос орындарды көрсету"
+
+#: meld/resources/ui/appwindow.ui:325
+msgid "Text wrapping"
+msgstr "Мәтінді тасымалдау"
+
+#: meld/resources/ui/appwindow.ui:332
 msgid "File Status"
 msgstr "Файл күйі"
 
-#: meld/resources/ui/appwindow.ui:310
+#: meld/resources/ui/appwindow.ui:334
 msgid "Same"
 msgstr "Бірдей"
 
-#: meld/resources/ui/appwindow.ui:314
+#: meld/resources/ui/appwindow.ui:338
 msgid "New"
 msgstr "Жаңа"
 
-#: meld/resources/ui/appwindow.ui:318 meld/resources/ui/appwindow.ui:341
+#: meld/resources/ui/appwindow.ui:342 meld/resources/ui/appwindow.ui:365
 #: meld/vc/_vc.py:93
 msgid "Modified"
 msgstr "Түзетілген"
 
-#: meld/resources/ui/appwindow.ui:328
+#: meld/resources/ui/appwindow.ui:352
 msgid "Ignore Filename Case"
 msgstr "Файл атының бас/кіші әріптерін елемеу"
 
-#: meld/resources/ui/appwindow.ui:332
+#: meld/resources/ui/appwindow.ui:356
 msgid "Normalize Unicode Paths"
 msgstr "Unicode жолдарын қалыпқа келтіру"
 
-#: meld/resources/ui/appwindow.ui:345
+#: meld/resources/ui/appwindow.ui:369
 msgid "Normal"
 msgstr "Қалыпты"
 
-#: meld/resources/ui/appwindow.ui:349 meld/vc/_vc.py:87
+#: meld/resources/ui/appwindow.ui:373 meld/vc/_vc.py:87
 msgid "Unversioned"
 msgstr "Нұсқаланбаған"
 
-#: meld/resources/ui/appwindow.ui:353 meld/vc/_vc.py:86
+#: meld/resources/ui/appwindow.ui:377 meld/vc/_vc.py:86
 msgid "Ignored"
 msgstr "Елеусіз"
 
-#: meld/resources/ui/appwindow.ui:360
+#: meld/resources/ui/appwindow.ui:384
 msgid "Flatten Folders"
 msgstr "Бумаларды жазық көрсету"
 
@@ -1562,10 +1554,6 @@ msgstr "Жол нөмірлерін көрсету"
 msgid "Display line numbers next to each line of text"
 msgstr "Әрбір мәтін жолының қасында жол нөмірлерін көрсету"
 
-#: meld/resources/ui/preferences.ui:123 meld/resources/ui/statusbar-menu.ui:9
-msgid "Show whitespace"
-msgstr "Бос орындарды көрсету"
-
 #: meld/resources/ui/preferences.ui:130
 msgid "Indentation"
 msgstr "Шегініс"
@@ -1771,10 +1759,6 @@ msgstr ""
 msgid "_Save"
 msgstr "_Сақтау"
 
-#: meld/resources/ui/statusbar-menu.ui:17
-msgid "Text wrapping"
-msgstr "Мәтінді тасымалдау"
-
 #: meld/resources/ui/vcview.ui:11
 msgid "Commit changes to version control"
 msgstr "Өзгерістерді нұсқаны басқаруға коммиттеу"
@@ -1940,12 +1924,12 @@ msgstr ""
 "Мәтіндік сүзгілер қолданылуда, олар мазмұндық айырмашылықтарды жасыруы "
 "мүмкін."
 
-#: meld/dirdiff.py:1179 meld/filediff.py:2169
+#: meld/dirdiff.py:1179 meld/filediff.py:2172
 msgid "Hide"
 msgstr "Жасыру"
 
-#: meld/dirdiff.py:1181 meld/filediff.py:2171 meld/filediff.py:2201
-#: meld/filediff.py:2203 meld/filediff.py:2227 meld/ui/msgarea.py:139
+#: meld/dirdiff.py:1181 meld/filediff.py:2174 meld/filediff.py:2204
+#: meld/filediff.py:2206 meld/filediff.py:2230 meld/ui/msgarea.py:139
 #: meld/ui/msgarea.py:151
 msgid "Hi_de"
 msgstr "Жасы_ру"
@@ -2049,11 +2033,11 @@ msgid "External opening of files of type “{file_type}” is not supported"
 msgstr ""
 "«{file_type}» типті файлдарды сыртқы қолданбада ашуға қолдау көрсетілмейді"
 
-#: meld/filediff.py:1249
+#: meld/filediff.py:1252
 msgid "Comparison results will be inaccurate"
 msgstr "Салыстыру нәтижелері дәл болмайды"
 
-#: meld/filediff.py:1251
+#: meld/filediff.py:1254
 msgid ""
 "A filter changed the number of lines in the file, which is unsupported. The "
 "comparison will not be accurate."
@@ -2061,28 +2045,28 @@ msgstr ""
 "Сүзгі файлдағы жолдар санын өзгертті, бұл қолдау көрсетілмейтін әрекет. "
 "Салыстыру дәл болмайды."
 
-#: meld/filediff.py:1293
+#: meld/filediff.py:1296
 msgid "Mark conflict as resolved?"
 msgstr "Қақтығысты шешілді деп белгілеу керек пе?"
 
-#: meld/filediff.py:1295
+#: meld/filediff.py:1298
 msgid ""
 "If the conflict was resolved successfully, you may mark it as resolved now."
 msgstr "Егер қақтығыс сәтті шешілсе, оны қазір шешілді деп белгілеуге болады."
 
-#: meld/filediff.py:1299
+#: meld/filediff.py:1302
 msgid "Cancel"
 msgstr "Бас тарту"
 
-#: meld/filediff.py:1300
+#: meld/filediff.py:1303
 msgid "Mark _Resolved"
 msgstr "_Шешілді деп белгілеу"
 
-#: meld/filediff.py:1579 meld/imagediff.py:251
+#: meld/filediff.py:1582 meld/imagediff.py:251
 msgid "File comparison:"
 msgstr "Файлдарды салыстыру:"
 
-#: meld/filediff.py:1725
+#: meld/filediff.py:1728
 #, python-brace-format
 msgid ""
 "Line {line_number} exceeded maximum line length ({line_length} > "
@@ -2096,47 +2080,47 @@ msgstr ""
 "Өте ұзын жолдары бар файлдарды жүктеу Meld жұмысын баяулатуы немесе оның "
 "жауап бермеуіне әкелуі мүмкін."
 
-#: meld/filediff.py:1775
+#: meld/filediff.py:1778
 #, python-format
 msgid "There was a problem opening the file “%s”."
 msgstr "«%s» файлын ашу кезінде мәселе туындады."
 
-#: meld/filediff.py:1802
+#: meld/filediff.py:1805
 #, python-format
 msgid "File %s appears to be a binary file."
 msgstr "%s файлы бинарлық файл сияқты."
 
-#: meld/filediff.py:1803
+#: meld/filediff.py:1806
 msgid "Do you want to open the file using the default application?"
 msgstr "Файлды әдепкі қолданба көмегімен ашуды қалайсыз ба?"
 
-#: meld/filediff.py:1808
+#: meld/filediff.py:1811
 msgid "Open"
 msgstr "Ашу"
 
-#: meld/filediff.py:1913
+#: meld/filediff.py:1916
 #, python-format
 msgid "File %s has changed on disk"
 msgstr "%s файлы дискіде өзгертілді"
 
-#: meld/filediff.py:1914
+#: meld/filediff.py:1917
 msgid "Do you want to reload the file?"
 msgstr "Файлды қайта жүктеуді қалайсыз ба?"
 
-#: meld/filediff.py:1919
+#: meld/filediff.py:1922
 msgid "_Reload"
 msgstr "_Қайта жүктеу"
 
-#: meld/filediff.py:2121
+#: meld/filediff.py:2124
 #, python-brace-format
 msgid "File {} is being compared to itself"
 msgstr "{} файлы өзімен салыстырылуда"
 
-#: meld/filediff.py:2132
+#: meld/filediff.py:2135
 msgid "Files are identical"
 msgstr "Файлдар бірдей"
 
-#: meld/filediff.py:2146
+#: meld/filediff.py:2149
 msgid ""
 "Text filters are being used, and may be masking differences between files. "
 "Would you like to compare the unfiltered files?"
@@ -2144,11 +2128,11 @@ msgstr ""
 "Мәтіндік сүзгілер қолданылуда және олар файлдар арасындағы айырмашылықтарды "
 "жасыруы мүмкін. Сүзгіленбеген файлдарды салыстыруды қалайсыз ба?"
 
-#: meld/filediff.py:2152
+#: meld/filediff.py:2155
 msgid "Files differ in line endings only"
 msgstr "Файлдар тек жол соңы таңбаларымен ерекшеленеді"
 
-#: meld/filediff.py:2154
+#: meld/filediff.py:2157
 #, python-format
 msgid ""
 "Files are identical except for differing line endings:\n"
@@ -2157,15 +2141,15 @@ msgstr ""
 "Файлдар жол соңы таңбаларынан бөлек бірдей:\n"
 "%s"
 
-#: meld/filediff.py:2174
+#: meld/filediff.py:2177
 msgid "Show without filters"
 msgstr "Сүзгісіз көрсету"
 
-#: meld/filediff.py:2193
+#: meld/filediff.py:2196
 msgid "Change highlighting incomplete"
 msgstr "Өзгерісті ерекшелеу толық емес"
 
-#: meld/filediff.py:2195
+#: meld/filediff.py:2198
 msgid ""
 "Some changes were not highlighted because they were too large. You can force "
 "Meld to take longer to highlight larger changes, though this may be slow."
@@ -2174,23 +2158,23 @@ msgstr ""
 "үлкен өзгерістерді ерекшелеу үшін көбірек уақыт бөлуге мәжбүрлей аласыз, "
 "бірақ бұл баяулауы мүмкін."
 
-#: meld/filediff.py:2204
+#: meld/filediff.py:2207
 msgid "Keep highlighting"
 msgstr "Ерекшелеуді сақтау"
 
-#: meld/filediff.py:2206
+#: meld/filediff.py:2209
 msgid "_Keep highlighting"
 msgstr "_Ерекшелеуді сақтау"
 
-#: meld/filediff.py:2228
+#: meld/filediff.py:2231
 msgid "_Load anyway"
 msgstr "Сонда да жү_ктеу"
 
-#: meld/filediff.py:2239
+#: meld/filediff.py:2242
 msgid "Saving failed"
 msgstr "Сақтау сәтсіз аяқталды"
 
-#: meld/filediff.py:2241
+#: meld/filediff.py:2244
 msgid ""
 "Please consider copying any critical changes to another program or file to "
 "avoid data loss."
@@ -2198,36 +2182,36 @@ msgstr ""
 "Деректердің жоғалуын болдырмау үшін маңызды өзгерістерді басқа бағдарламаға "
 "немесе файлға көшіруді қарастырыңыз."
 
-#: meld/filediff.py:2250
+#: meld/filediff.py:2253
 msgid "Save Left Pane As"
 msgstr "Сол жақ панельді қалайша сақтау"
 
-#: meld/filediff.py:2252
+#: meld/filediff.py:2255
 msgid "Save Middle Pane As"
 msgstr "Ортаңғы панельді қалайша сақтау"
 
-#: meld/filediff.py:2254
+#: meld/filediff.py:2257
 msgid "Save Right Pane As"
 msgstr "Оң жақ панельді қалайша сақтау"
 
-#: meld/filediff.py:2275
+#: meld/filediff.py:2278
 #, python-format
 msgid "File %s has changed on disk since it was opened"
 msgstr "%s файлы ашылғаннан бері дискіде өзгертілді"
 
-#: meld/filediff.py:2278
+#: meld/filediff.py:2281
 msgid "If you save it, any external changes will be lost."
 msgstr "Егер оны сақтасаңыз, кез келген сыртқы өзгерістер жоғалады."
 
-#: meld/filediff.py:2282
+#: meld/filediff.py:2285
 msgid "Save Anyway"
 msgstr "Бәрібір сақтау"
 
-#: meld/filediff.py:2283
+#: meld/filediff.py:2286
 msgid "Don’t Save"
 msgstr "Сақтамау"
 
-#: meld/filediff.py:2321
+#: meld/filediff.py:2324
 #, python-brace-format
 msgid ""
 "File “{}” contains characters that can’t be encoded using its current "
@@ -2236,7 +2220,7 @@ msgstr ""
 "«{}» файлы ағымдағы «{}» кодтауы арқылы кодтауға келмейтін таңбаларды "
 "қамтиды."
 
-#: meld/filediff.py:2325 meld/patchdialog.py:127
+#: meld/filediff.py:2328 meld/patchdialog.py:127
 #, python-format
 msgid ""
 "Couldn’t save file due to:\n"
@@ -2245,16 +2229,16 @@ msgstr ""
 "Файлды сақтау мүмкін болмады:\n"
 "%s"
 
-#: meld/filediff.py:2328 meld/patchdialog.py:126
+#: meld/filediff.py:2331 meld/patchdialog.py:126
 #, python-format
 msgid "Could not save file %s."
 msgstr "%s файлын сақтау мүмкін болмады."
 
-#: meld/filediff.py:2745
+#: meld/filediff.py:2749
 msgid "Live comparison updating disabled"
 msgstr "Тікелей салыстыруды жаңарту сөндірілген"
 
-#: meld/filediff.py:2747
+#: meld/filediff.py:2751
 msgid ""
 "Live updating of comparisons is disabled when synchronization points are "
 "active. You can still manually refresh the comparison, and live updates will "
@@ -2264,19 +2248,19 @@ msgstr ""
 "сөндіріледі. Салыстыруды қолмен жаңартуға болады, ал синхрондау нүктелері "
 "тазартылғанда тікелей жаңарту қайта басталады."
 
-#: meld/filediff.py:2787
+#: meld/filediff.py:2791
 msgid "Can't swap unsaved files"
 msgstr "Сақталмаған файлдарды ауыстыру мүмкін емес"
 
-#: meld/filediff.py:2788
+#: meld/filediff.py:2792
 msgid "Files must be saved to disk before swapping panes."
 msgstr "Панельдерді ауыстыру алдында файлдар дискіге сақталуы керек."
 
-#: meld/filediff.py:2794
+#: meld/filediff.py:2798
 msgid "Can't swap version control comparisons"
 msgstr "Нұсқаны басқару салыстыруларын ауыстыру мүмкін емес"
 
-#: meld/filediff.py:2795
+#: meld/filediff.py:2799
 msgid "Swapping panes is not supported in version control mode."
 msgstr "Панельдерді ауыстыруға нұсқаны басқару режимінде қолдау көрсетілмейді."
 
@@ -2420,29 +2404,29 @@ msgstr "«{}» қашықтағы бумасына қолдау көрсетіл
 msgid "<unnamed>"
 msgstr "<атауы жоқ>"
 
-#: meld/meldwindow.py:138
+#: meld/meldwindow.py:139
 msgid "Filename"
 msgstr "Файл аты"
 
-#: meld/meldwindow.py:374
+#: meld/meldwindow.py:375
 #, python-format
 msgid "Need three files to auto-merge, got: %r"
 msgstr "Автоматты түрде біріктіру үшін үш файл керек, алынғаны: %r"
 
-#: meld/meldwindow.py:403
+#: meld/meldwindow.py:404
 msgid "Cannot compare a mixture of files and directories"
 msgstr "Файлдар мен бумалардың аралас жиынтығын салыстыру мүмкін емес"
 
-#: meld/meldwindow.py:447
+#: meld/meldwindow.py:448
 msgid "Failed to mount archive"
 msgstr "Архивті тіркеу сәтсіз аяқталды"
 
-#: meld/meldwindow.py:448
+#: meld/meldwindow.py:449
 #, python-brace-format
 msgid "Error mounting archive {uri}: {error}"
 msgstr "{uri} архивін тіркеу қатесі: {error}"
 
-#: meld/meldwindow.py:509
+#: meld/meldwindow.py:510
 msgid "Cannot compare a non-existent file"
 msgstr "Жоқ файлды салыстыру мүмкін емес"
 
@@ -2573,15 +2557,9 @@ msgstr "Атауы жоқ файл"
 msgid "Ln {line}, Col {column}"
 msgstr "Жол {line}, Баған {column}"
 
-#: meld/ui/statusbar.py:160
+#: meld/ui/statusbar.py:159
 msgid "Line you want to move the cursor to"
 msgstr "Курсорды орналастырғыңыз келетін жол"
-
-#. TRANSLATORS: This is the status bar label for a group of settings,
-#. such as text wrapping, show line numbers, whitespace, etc.
-#: meld/ui/statusbar.py:272
-msgid "Display"
-msgstr "Көрсету"
 
 #: meld/ui/vcdialogs.py:58
 msgid "No files will be committed"
@@ -2776,6 +2754,26 @@ msgid ""
 msgstr ""
 "Бұл әрекет барлық таңдалған файлдар мен бумаларды, және таңдалған бумалардың "
 "ішіндегі барлық файлдарды нұсқаны басқару жүйесінен өшіреді."
+
+#~ msgctxt "shortcut window"
+#~ msgid "Windows and Tabs"
+#~ msgstr "Терезелер мен беттер"
+
+#~ msgctxt "shortcut window"
+#~ msgid "Common Actions"
+#~ msgstr "Жалпы әрекеттер"
+
+#~ msgctxt "shortcut window"
+#~ msgid "Panes"
+#~ msgstr "Панельдер"
+
+#~ msgctxt "shortcut window"
+#~ msgid "Tabs"
+#~ msgstr "Беттер"
+
+#~ msgctxt "shortcut window"
+#~ msgid "Version control comparison"
+#~ msgstr "Нұсқаны басқару салыстыруы"
 
 #~ msgid ""
 #~ "Whether to highlight syntax in comparisons. Because of Meld’s own color "
