@@ -1,0 +1,2484 @@
+# Azerbaijani translation for meld.
+# Copyright (C) 2026 meld's COPYRIGHT HOLDER
+# This file is distributed under the same license as the meld package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+# Ramal Rahimov <jhonaluman@gmail.com>, 2026.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: meld main\n"
+"Report-Msgid-Bugs-To: https://gitlab.gnome.org/GNOME/meld/issues\n"
+"POT-Creation-Date: 2026-12-05 00:20+0000\n"
+"PO-Revision-Date: 2026-12-26 19:20+0300\n"
+"Last-Translator: Ramal Rahimov <jhonaluman@gmail.com>\n"
+"Language-Team: Azerbaijan Linux Community <https://azelinux.com>\n"
+"Language: az\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: bin/meld:272
+#, c-format
+msgid "Meld requires %s."
+msgstr "Meld üçün %s tələb olunur."
+
+#: data/org.gnome.Meld.desktop.in.in:2 meld/resources/data/org.gnome.Meld.metainfo.xml.in.in:10 meld/resources/ui/appwindow.ui:7
+msgid "Meld"
+msgstr "Meld"
+
+#: data/org.gnome.Meld.desktop.in.in:3
+msgid "Diff Viewer"
+msgstr "Fərq baxıcısı"
+
+#: data/org.gnome.Meld.desktop.in.in:4 meld/resources/data/org.gnome.Meld.metainfo.xml.in.in:11
+msgid "Compare and merge your files"
+msgstr "Fayllarınızı müqayisə edin və birləşdirin"
+
+#. TRANSLATORS: Search terms to find this application. Do NOT translate or localize the semicolons! The list MUST also end with a semicolon!
+#: data/org.gnome.Meld.desktop.in.in:6
+msgid "diff;merge;"
+msgstr "fərq;birləşdirmə;diff;merge;"
+
+#: data/mime/org.gnome.Meld.xml.in:4
+msgid "Meld comparison description"
+msgstr "Meld müqayisə təsviri"
+
+#: data/org.gnome.Meld.gschema.xml:43
+msgid "Default window width"
+msgstr "Standart pəncərə eni"
+
+#: data/org.gnome.Meld.gschema.xml:47
+msgid "Default window height"
+msgstr "Standart pəncərə hündürlüyü"
+
+#: data/org.gnome.Meld.gschema.xml:51
+msgid "Default window maximized state"
+msgstr "Standart pəncərə böyüdülmə vəziyyəti"
+
+#: data/org.gnome.Meld.gschema.xml:64
+msgid "Style Variant"
+msgstr "Üslub variantı"
+
+#: data/org.gnome.Meld.gschema.xml:65
+msgid "Whether to force the light or dark variant of the GTK theme. If set to 'default', the application will follow the system default variant."
+msgstr "GTK mövzusunun açıq və ya tünd variantının məcbur edilib-edilməyəcəyi. “default” təyin edilibsə, tətbiq sistemin standart variantını izləyir."
+
+#: data/org.gnome.Meld.gschema.xml:71
+msgid "Additional automatically detected text encodings"
+msgstr "Avtomatik aşkarlanan əlavə mətn kodlaşdırmaları"
+
+#: data/org.gnome.Meld.gschema.xml:72
+msgid "Meld will use these text encodings to try to decode loaded text files before trying any other encodings. In addition to the encodings in this list, UTF-8 and the current locale-default encoding will always be used; other encodings may also be tried, depending on the user’s locale."
+msgstr "Meld yüklənmiş mətn fayllarını oxuyarkən digər kodlaşdırmalardan əvvəl bunları sınayır. Bu siyahıdakılardan başqa, UTF-8 və cari lokalın standart kodlaşdırması həmişə istifadə olunur; istifadəçinin lokalından asılı olaraq digər kodlaşdırmalar da sınana bilər."
+
+#: data/org.gnome.Meld.gschema.xml:79
+msgid "Width of an indentation step"
+msgstr "Girinti addımının eni"
+
+#: data/org.gnome.Meld.gschema.xml:80
+msgid "The number of spaces to use for a single indent step"
+msgstr "Bir girinti addımı üçün istifadə olunacaq boşluqların sayı"
+
+#: data/org.gnome.Meld.gschema.xml:84
+msgid "Whether to indent using spaces or tabs"
+msgstr "Girintinin boşluqlarla, yoxsa tablarla edilməsi"
+
+#: data/org.gnome.Meld.gschema.xml:85
+msgid "If true, any new indentation will use spaces instead of tabs."
+msgstr "Doğru olduqda, hər yeni girintidə tab əvəzinə boşluqlardan istifadə olunur."
+
+#: data/org.gnome.Meld.gschema.xml:89 meld/resources/ui/appwindow.ui:313
+msgid "Show line numbers"
+msgstr "Sətir nömrələrini göstər"
+
+#: data/org.gnome.Meld.gschema.xml:90
+msgid "If true, line numbers will be shown in the gutter of file comparisons."
+msgstr "Doğru olduqda, fayl müqayisələrinin kənarında sətir nömrələri göstərilir."
+
+#: data/org.gnome.Meld.gschema.xml:94
+msgid "Highlight syntax"
+msgstr "Sintaksisi vurğula"
+
+#: data/org.gnome.Meld.gschema.xml:95
+msgid "Whether to highlight syntax in comparisons."
+msgstr "Müqayisələrdə sintaksisin vurğulanıb-vurğulanmayacağı."
+
+#: data/org.gnome.Meld.gschema.xml:99
+msgid "Color scheme to use for syntax highlighting"
+msgstr "Sintaksis vurğulaması üçün rəng sxemi"
+
+#: data/org.gnome.Meld.gschema.xml:100
+msgid "Used by GtkSourceView to determine colors for syntax highlighting"
+msgstr "Sintaksis vurğulamasının rənglərini müəyyən etmək üçün GtkSourceView tərəfindən istifadə olunur"
+
+#: data/org.gnome.Meld.gschema.xml:104
+msgid "Draw whitespace"
+msgstr "Boşluqları göstər"
+
+#: data/org.gnome.Meld.gschema.xml:105
+msgid "If true, whitespace characters will be drawn in comparisons even if they are not in a changed area."
+msgstr "Doğru olduqda, dəyişmiş sahədə olmasa belə, müqayisələrdə boşluq simvolları göstərilir."
+
+#: data/org.gnome.Meld.gschema.xml:114
+msgid "Wrap mode"
+msgstr "Sətir keçirmə rejimi"
+
+#: data/org.gnome.Meld.gschema.xml:115
+msgid "Lines in file comparisons will be wrapped according to this setting, either not at all ('none'), at any character ('char') or only at the end of words ('word')."
+msgstr "Fayl müqayisələrində sətirlər bu tənzimləməyə əsasən növbəti sətrə keçirilir: heç vaxt (“none”), istənilən simvolda (“char”) və ya yalnız sözlərin sonunda (“word”)."
+
+#: data/org.gnome.Meld.gschema.xml:122 meld/resources/ui/appwindow.ui:321
+msgid "Highlight current line"
+msgstr "Cari sətri vurğula"
+
+#: data/org.gnome.Meld.gschema.xml:123
+msgid "If true, the line containing the cursor will be highlighted in file comparisons."
+msgstr "Doğru olduqda, fayl müqayisələrində kursorun olduğu sətir vurğulanır."
+
+#: data/org.gnome.Meld.gschema.xml:127
+msgid "Use the system default monospace font"
+msgstr "Sistemin standart sabit enli şriftindən istifadə et"
+
+#: data/org.gnome.Meld.gschema.xml:128
+msgid "If false, custom-font will be used instead of the system monospace font."
+msgstr "Yanlış olduqda, sistemin sabit enli şrifti əvəzinə custom-font istifadə olunur."
+
+#: data/org.gnome.Meld.gschema.xml:132
+msgid "Custom font"
+msgstr "Fərdi şrift"
+
+#: data/org.gnome.Meld.gschema.xml:133
+msgid "The custom font to use, stored as a string and parsed as a Pango font description."
+msgstr "İstifadə olunacaq fərdi şrift; sətir kimi saxlanılır və Pango şrift təsviri kimi təhlil edilir."
+
+#: data/org.gnome.Meld.gschema.xml:139
+msgid "Show overview source map"
+msgstr "İcmal mənbə xəritəsini göstər"
+
+#: data/org.gnome.Meld.gschema.xml:140
+msgid "If true, file comparisons will have paired source maps for compared files."
+msgstr "Doğru olduqda, fayl müqayisələrində müqayisə edilən fayllar üçün qoşa mənbə xəritələri olur."
+
+#: data/org.gnome.Meld.gschema.xml:145
+msgid "Style of overview map"
+msgstr "İcmal xəritəsinin üslubu"
+
+#: data/org.gnome.Meld.gschema.xml:146
+msgid "Style options for how the overview map is displayed."
+msgstr "İcmal xəritəsinin göstərilmə üslubu seçimləri."
+
+#: data/org.gnome.Meld.gschema.xml:152
+msgid "Ignore blank lines when comparing files"
+msgstr "Faylları müqayisə edərkən boş sətirləri nəzərə alma"
+
+#: data/org.gnome.Meld.gschema.xml:153
+msgid "If true, blank lines will be trimmed when highlighting changes between files."
+msgstr "Doğru olduqda, fayllar arasındakı dəyişikliklər vurğulanarkən boş sətirlər kəsilir."
+
+#: data/org.gnome.Meld.gschema.xml:160
+msgid "Use the system default editor"
+msgstr "Sistemin standart redaktorundan istifadə et"
+
+#: data/org.gnome.Meld.gschema.xml:161
+msgid "If false, custom-editor-command will be used instead of the system editor when opening files externally."
+msgstr "Yanlış olduqda, faylları kənarda açanda sistem redaktoru əvəzinə custom-editor-command istifadə olunur."
+
+#: data/org.gnome.Meld.gschema.xml:165
+msgid "The custom editor launch command"
+msgstr "Fərdi redaktorun işə salınma əmri"
+
+#: data/org.gnome.Meld.gschema.xml:166
+msgid "The command used to launch a custom editor. Some limited templating is supported here; at the moment '{file}' and '{line}' are recognised tokens."
+msgstr "Fərdi redaktoru işə salmaq üçün istifadə olunan əmr. Məhdud şablonlaşdırma dəstəklənir; hazırda “{file}” və “{line}” tanınır."
+
+#: data/org.gnome.Meld.gschema.xml:172
+msgid "Columns to display"
+msgstr "Göstəriləcək sütunlar"
+
+#: data/org.gnome.Meld.gschema.xml:173
+msgid "List of column names in folder comparison and whether they should be displayed."
+msgstr "Qovluq müqayisəsindəki sütun adlarının siyahısı və göstərilib-göstərilməyəcəyi."
+
+#: data/org.gnome.Meld.gschema.xml:177 meld/resources/ui/preferences.ui:241
+msgid "Ignore symbolic links"
+msgstr "Simvolik keçidləri nəzərə alma"
+
+#: data/org.gnome.Meld.gschema.xml:178
+msgid "If true, folder comparisons do not follow symbolic links when traversing the folder tree."
+msgstr "Doğru olduqda, qovluq müqayisələri qovluq ağacını gəzərkən simvolik keçidləri izləmir."
+
+#: data/org.gnome.Meld.gschema.xml:182
+msgid "Use shallow comparison"
+msgstr "Dayaz müqayisədən istifadə et"
+
+#: data/org.gnome.Meld.gschema.xml:183
+msgid "If true, folder comparisons compare files based solely on size and mtime, considering files to be identical if their size and mtime match, and different otherwise."
+msgstr "Doğru olduqda, qovluq müqayisələri faylları yalnız ölçü və mtime əsasında müqayisə edir: bunlar uyğun gələndə fayllar eyni, əks halda fərqli sayılır."
+
+#: data/org.gnome.Meld.gschema.xml:187
+msgid "File timestamp resolution"
+msgstr "Fayl vaxt möhürünün dəqiqliyi"
+
+#: data/org.gnome.Meld.gschema.xml:188
+msgid "When comparing based on mtime, this is the minimum difference in nanoseconds between two files before they’re considered to have different mtimes. This is useful when comparing files between filesystems with different timestamp resolution."
+msgstr "mtime əsasında müqayisədə iki faylın mtime dəyərinin fərqli sayılması üçün aralarındakı ən kiçik nanosaniyə fərqi. Bu, vaxt möhürü dəqiqliyi fərqli olan fayl sistemləri arasında faylları müqayisə edəndə faydalıdır."
+
+#: data/org.gnome.Meld.gschema.xml:192 meld/resources/ui/preferences.ui:250
+msgid "Apply text filters during folder comparisons"
+msgstr "Qovluq müqayisələrində mətn süzgəclərini tətbiq et"
+
+#: data/org.gnome.Meld.gschema.xml:193
+msgid "If true, folder comparisons that compare file contents also apply active text filters and the blank line trimming option, and ignore newline differences."
+msgstr "Doğru olduqda, faylların məzmununu müqayisə edən qovluq müqayisələri aktiv mətn süzgəclərini və boş sətirlərin kəsilməsi seçimini də tətbiq edir, sətir sonu fərqlərini nəzərə almır."
+
+#: data/org.gnome.Meld.gschema.xml:197
+msgid "File status filters"
+msgstr "Fayl vəziyyəti süzgəcləri"
+
+#: data/org.gnome.Meld.gschema.xml:198
+msgid "List of statuses used to filter visible files in folder comparison."
+msgstr "Qovluq müqayisəsində görünən faylları süzmək üçün vəziyyətlərin siyahısı."
+
+#: data/org.gnome.Meld.gschema.xml:204
+msgid "Show the version control console output"
+msgstr "Versiya idarəetməsinin konsol çıxışını göstər"
+
+#: data/org.gnome.Meld.gschema.xml:205
+msgid "If true, a console output section will be shown in version control views, showing the commands run for version control operations."
+msgstr "Doğru olduqda, versiya idarəetməsi görünüşlərində icra edilən əmrləri göstərən konsol çıxışı bölməsi olur."
+
+#: data/org.gnome.Meld.gschema.xml:209
+msgid "Version control pane position"
+msgstr "Versiya idarəetməsi panelinin mövqeyi"
+
+#: data/org.gnome.Meld.gschema.xml:210
+msgid "This is the height of the main version control tree when the console pane is shown."
+msgstr "Konsol paneli göstəriləndə əsas versiya idarəetməsi ağacının hündürlüyü."
+
+#: data/org.gnome.Meld.gschema.xml:214
+msgid "Present version comparisons as left-local/right-remote"
+msgstr "Versiya müqayisələrini solda yerli, sağda uzaq olmaqla göstər"
+
+#: data/org.gnome.Meld.gschema.xml:215
+msgid "If true, version control comparisons will use a left-is-local, right-is-remote scheme to determine what order to present files in panes. Otherwise, a left-is-theirs, right-is-mine scheme is used."
+msgstr "Doğru olduqda, versiya idarəetməsi müqayisələrində fayllar solda yerli, sağda uzaq olmaqla düzülür. Əks halda solda onlarınkı, sağda mənimki sxemi istifadə olunur."
+
+#: data/org.gnome.Meld.gschema.xml:219
+msgid "Order for files in three-way version control merge comparisons"
+msgstr "Üçtərəfli versiya idarəetməsi birləşdirmələrində faylların sırası"
+
+#: data/org.gnome.Meld.gschema.xml:220
+msgid "Choices for file order are remote/merged/local and local/merged/remote. This preference only affects three-way comparisons launched from the version control view, so is used solely for merges/conflict resolution within Meld."
+msgstr "Faylların sırası üçün seçimlər remote/merged/local və local/merged/remote-dur. Bu seçim yalnız versiya idarəetməsi görünüşündən açılan üçtərəfli müqayisələrə təsir edir, yəni ancaq Meld daxilində birləşdirmə və ziddiyyətlərin həlli üçün istifadə olunur."
+
+#: data/org.gnome.Meld.gschema.xml:224
+msgid "Show margin in commit message editor"
+msgstr "Kommit mesajı redaktorunda kənarı göstər"
+
+#: data/org.gnome.Meld.gschema.xml:225
+msgid "If true, a guide will be displayed to show what column the margin is at in the version control commit message editor."
+msgstr "Doğru olduqda, versiya idarəetməsinin kommit mesajı redaktorunda kənarın hansı sütunda olduğunu göstərən xətt görünür."
+
+#: data/org.gnome.Meld.gschema.xml:229
+msgid "Margin column in commit message editor"
+msgstr "Kommit mesajı redaktorunda kənar sütunu"
+
+#: data/org.gnome.Meld.gschema.xml:230
+msgid "The column at which to show the margin in the version control commit message editor."
+msgstr "Versiya idarəetməsinin kommit mesajı redaktorunda kənarın göstəriləcəyi sütun."
+
+#: data/org.gnome.Meld.gschema.xml:234
+msgid "Automatically hard-wrap commit messages"
+msgstr "Kommit mesajlarını avtomatik sətirlərə böl"
+
+#: data/org.gnome.Meld.gschema.xml:235
+msgid "If true, the version control commit message editor will hard-wrap (i.e., insert line breaks) at the commit margin before commit."
+msgstr "Doğru olduqda, versiya idarəetməsinin kommit mesajı redaktoru kommitdən əvvəl mətni kənarda sətirlərə bölür (yəni sətir sonları əlavə edir)."
+
+#: data/org.gnome.Meld.gschema.xml:239
+msgid "Version control status filters"
+msgstr "Versiya idarəetməsinin vəziyyət süzgəcləri"
+
+#: data/org.gnome.Meld.gschema.xml:240
+msgid "List of statuses used to filter visible files in version control comparison."
+msgstr "Versiya idarəetməsi müqayisəsində görünən faylları süzmək üçün vəziyyətlərin siyahısı."
+
+#. Translators: A list of default filters, each of which is
+#. composed of a (name, enabled, pattern) in GVariant syntax.
+#. Please only translate the name of each filter.
+#: data/org.gnome.Meld.gschema.xml:250
+msgid ""
+"[\n"
+"              (\"Backups\", true, \"#*# .#* ~* *~ *.{orig,bak,swp}\"),\n"
+"              (\"OS-Specific Metadata\", true, \".DS_Store ._* .Spotlight-V100 .Trashes Thumbs.db Desktop.ini\"),\n"
+"              (\"Version Control\", true, \"_MTN .bzr .svn .svn .hg .fslckout _FOSSIL_ .fos CVS _darcs .git .svn .osc\"),\n"
+"              (\"Binaries\", true, \"*.{pyc,a,obj,o,so,la,lib,dll,exe}\"),\n"
+"              (\"Media\", false, \"*.{jxl,jpg,jpeg,gif,png,avif,webp,heif,heic,bmp,tif,tiff,raw,dng,cr2,wav,wave,mp3,ogg,oga,vorbis,spx,opus,flac,ac3,aac,aif,aiff,aifc,alac,m4a,3gp,wma,aup,aup3,avi,mov,mpg,mpeg,mp4,m4v,webm,ogv,flv,xcf,xpm,ora,kra,psd,psp}\")\n"
+"            ]"
+msgstr ""
+"[\n"
+"              (\"Ehtiyat nüsxələr\", true, \"#*# .#* ~* *~ *.{orig,bak,swp}\"),\n"
+"              (\"Əməliyyat sisteminə məxsus metaverilənlər\", true, \".DS_Store ._* .Spotlight-V100 .Trashes Thumbs.db Desktop.ini\"),\n"
+"              (\"Versiya idarəetməsi\", true, \"_MTN .bzr .svn .svn .hg .fslckout _FOSSIL_ .fos CVS _darcs .git .svn .osc\"),\n"
+"              (\"Binar fayllar\", true, \"*.{pyc,a,obj,o,so,la,lib,dll,exe}\"),\n"
+"              (\"Media\", false, \"*.{jxl,jpg,jpeg,gif,png,avif,webp,heif,heic,bmp,tif,tiff,raw,dng,cr2,wav,wave,mp3,ogg,oga,vorbis,spx,opus,flac,ac3,aac,aif,aiff,aifc,alac,m4a,3gp,wma,aup,aup3,avi,mov,mpg,mpeg,mp4,m4v,webm,ogv,flv,xcf,xpm,ora,kra,psd,psp}\")\n"
+"            ]"
+
+#: data/org.gnome.Meld.gschema.xml:259
+msgid "Filename-based filters"
+msgstr "Fayl adına görə süzgəclər"
+
+#: data/org.gnome.Meld.gschema.xml:260
+msgid "List of predefined filename-based filters that, if active, will remove matching files from a folder comparison."
+msgstr "Hazır fayl adı süzgəclərinin siyahısı; aktiv olduqda, uyğun fayllar qovluq müqayisəsindən çıxarılır."
+
+#. Translators: A list of default filters, each of which is
+#. composed of a (name, enabled, pattern) in GVariant syntax.
+#. Please only translate the name of each filter.
+#: data/org.gnome.Meld.gschema.xml:268
+msgid ""
+"[\n"
+"              (\"CVS/SVN Keywords\", false, \"\\\\$\\\\w+(:[^\\\\n$]+)?\\\\$\"),\n"
+"              (\"C++ Comment\", false, \"//.*\"),\n"
+"              (\"C Comment\", false, \"/\\\\*.*?\\\\*/\"),\n"
+"              (\"All Whitespace\", false, \"[ \\\\t\\\\r\\\\f\\\\v]*\"),\n"
+"              (\"Leading Whitespace\", false, \"^[ \\\\t\\\\r\\\\f\\\\v]*\"),\n"
+"              (\"Trailing Whitespace\", false, \"[ \\\\t\\\\r\\\\f\\\\v]*$\"),\n"
+"              (\"Script Comment\", false, \"#.*\")\n"
+"            ]"
+msgstr ""
+"[\n"
+"              (\"CVS/SVN açar sözləri\", false, \"\\\\$\\\\w+(:[^\\\\n$]+)?\\\\$\"),\n"
+"              (\"C++ şərhi\", false, \"//.*\"),\n"
+"              (\"C şərhi\", false, \"/\\\\*.*?\\\\*/\"),\n"
+"              (\"Bütün boşluqlar\", false, \"[ \\\\t\\\\r\\\\f\\\\v]*\"),\n"
+"              (\"Baş boşluqlar\", false, \"^[ \\\\t\\\\r\\\\f\\\\v]*\"),\n"
+"              (\"Son boşluqlar\", false, \"[ \\\\t\\\\r\\\\f\\\\v]*$\"),\n"
+"              (\"Skript şərhi\", false, \"#.*\")\n"
+"            ]"
+
+#: data/org.gnome.Meld.gschema.xml:279
+msgid "Text-based filters"
+msgstr "Mətnə görə süzgəclər"
+
+#: data/org.gnome.Meld.gschema.xml:280
+msgid "List of predefined text-based regex filters that, if active, will remove text from being used in a file comparison. The text will still be displayed, but won’t contribute to the comparison itself."
+msgstr "Hazır müntəzəm ifadə süzgəclərinin siyahısı; aktiv olduqda, uyğun mətn fayl müqayisəsində istifadə olunmur. Mətn yenə göstərilir, amma müqayisəyə təsir etmir."
+
+#: data/styles/meld-base.style-scheme.xml.in:1
+msgid "Classic (Meld)"
+msgstr "Klassik (Meld)"
+
+#: data/styles/meld-base.style-scheme.xml.in:3
+msgid "Base color scheme for Meld highlighting"
+msgstr "Meld vurğulaması üçün əsas rəng sxemi"
+
+#: data/styles/meld-dark.style-scheme.xml.in:1
+msgid "Meld dark scheme"
+msgstr "Meld tünd sxemi"
+
+#: data/styles/meld-dark.style-scheme.xml.in:3
+msgid "Dark color scheme for Meld highlighting"
+msgstr "Meld vurğulaması üçün tünd rəng sxemi"
+
+#: meld/resources/data/org.gnome.Meld.metainfo.xml.in.in:13
+msgid "Meld is a visual diff and merge tool targeted at developers. Meld helps you compare files, directories, and version controlled projects. It provides two- and three-way comparison of both files and directories, and supports many version control systems including Git, Mercurial, Bazaar and Subversion."
+msgstr "Meld tərtibatçılar üçün vizual fərq və birləşdirmə alətidir. O, faylları, kataloqları və versiya idarəetməsindəki layihələri müqayisə etməyə kömək edir. Faylların və kataloqların iki və üçtərəfli müqayisəsini təmin edir, Git, Mercurial, Bazaar və Subversion daxil olmaqla bir çox versiya idarəetmə sistemini dəstəkləyir."
+
+#: meld/resources/data/org.gnome.Meld.metainfo.xml.in.in:20
+msgid "Meld helps you review code changes, understand patches, and makes enormous merge conflicts slightly less painful."
+msgstr "Meld kod dəyişikliklərinə baxmağa, yamaqları anlamağa kömək edir və nəhəng birləşdirmə ziddiyyətlərini bir az asanlaşdırır."
+
+#: meld/resources/data/org.gnome.Meld.metainfo.xml.in.in:51
+msgid "Kai Willadsen"
+msgstr "Kai Willadsen"
+
+#: meld/resources/shortcuts-dialog.ui:9
+msgctxt "shortcut window"
+msgid "General"
+msgstr "Ümumi"
+
+#: meld/resources/shortcuts-dialog.ui:13
+msgctxt "shortcut window"
+msgid "New comparison"
+msgstr "Yeni müqayisə"
+
+#: meld/resources/shortcuts-dialog.ui:19
+msgctxt "shortcut window"
+msgid "Close a comparison"
+msgstr "Müqayisəni bağla"
+
+#: meld/resources/shortcuts-dialog.ui:25
+msgctxt "shortcut window"
+msgid "Quit Meld"
+msgstr "Meld-dən çıx"
+
+#: meld/resources/shortcuts-dialog.ui:35
+msgctxt "shortcut window"
+msgid "Show help"
+msgstr "Köməyi göstər"
+
+#: meld/resources/shortcuts-dialog.ui:41
+msgctxt "shortcut window"
+msgid "Show preferences"
+msgstr "Seçimləri göstər"
+
+#: meld/resources/shortcuts-dialog.ui:47
+msgctxt "shortcut window"
+msgid "Keyboard shortcuts"
+msgstr "Klaviatura qısayolları"
+
+#: meld/resources/shortcuts-dialog.ui:54
+msgctxt "shortcut window"
+msgid "Open menu"
+msgstr "Menyunu aç"
+
+#: meld/resources/shortcuts-dialog.ui:60
+msgctxt "shortcut window"
+msgid "Fullscreen"
+msgstr "Tam ekran"
+
+#: meld/resources/shortcuts-dialog.ui:70
+msgctxt "shortcut window"
+msgid "Stop the current action"
+msgstr "Cari gedişatı dayandır"
+
+#: meld/resources/shortcuts-dialog.ui:76
+msgctxt "shortcut window"
+msgid "Refresh comparison"
+msgstr "Müqayisəni yenilə"
+
+#: meld/resources/shortcuts-dialog.ui:82
+msgctxt "shortcut window"
+msgid "Open externally"
+msgstr "Kənarda aç"
+
+#: meld/resources/shortcuts-dialog.ui:92
+msgctxt "shortcut window"
+msgid "Go to previous tab"
+msgstr "Əvvəlki vərəqəyə keç"
+
+#: meld/resources/shortcuts-dialog.ui:98
+msgctxt "shortcut window"
+msgid "Go to next tab"
+msgstr "Növbəti vərəqəyə keç"
+
+#: meld/resources/shortcuts-dialog.ui:104
+msgctxt "shortcut window"
+msgid "Switch to tab"
+msgstr "Vərəqəyə keç"
+
+#: meld/resources/shortcuts-dialog.ui:110
+msgctxt "shortcut window"
+msgid "Move tab left"
+msgstr "Vərəqəni sola köçür"
+
+#: meld/resources/shortcuts-dialog.ui:116
+msgctxt "shortcut window"
+msgid "Move tab right"
+msgstr "Vərəqəni sağa köçür"
+
+#: meld/resources/shortcuts-dialog.ui:126
+msgctxt "shortcut window"
+msgid "Previous comparison pane"
+msgstr "Əvvəlki müqayisə paneli"
+
+#: meld/resources/shortcuts-dialog.ui:132
+msgctxt "shortcut window"
+msgid "Next comparison pane"
+msgstr "Növbəti müqayisə paneli"
+
+#: meld/resources/shortcuts-dialog.ui:138
+msgctxt "shortcut window"
+msgid "Swap left and right panes"
+msgstr "Sol və sağ panelləri dəyiş"
+
+#: meld/resources/shortcuts-dialog.ui:145
+msgctxt "shortcut window"
+msgid "Changes"
+msgstr "Dəyişikliklər"
+
+#: meld/resources/shortcuts-dialog.ui:149
+msgctxt "shortcut window"
+msgid "Go to previous change"
+msgstr "Əvvəlki dəyişikliyə keç"
+
+#: meld/resources/shortcuts-dialog.ui:155
+msgctxt "shortcut window"
+msgid "Go to next change"
+msgstr "Növbəti dəyişikliyə keç"
+
+#: meld/resources/shortcuts-dialog.ui:162
+msgctxt "shortcut window"
+msgid "Editing"
+msgstr "Redaktə"
+
+#: meld/resources/shortcuts-dialog.ui:166
+msgctxt "shortcut window"
+msgid "Undo"
+msgstr "Geri qaytar"
+
+#: meld/resources/shortcuts-dialog.ui:172
+msgctxt "shortcut window"
+msgid "Redo"
+msgstr "Təkrarla"
+
+#: meld/resources/shortcuts-dialog.ui:178
+msgctxt "shortcut window"
+msgid "Cut"
+msgstr "Kəs"
+
+#: meld/resources/shortcuts-dialog.ui:184
+msgctxt "shortcut window"
+msgid "Copy"
+msgstr "Kopyala"
+
+#: meld/resources/shortcuts-dialog.ui:190
+msgctxt "shortcut window"
+msgid "Paste"
+msgstr "Yapışdır"
+
+#: meld/resources/shortcuts-dialog.ui:196
+msgctxt "shortcut window"
+msgid "Find"
+msgstr "Tap"
+
+#: meld/resources/shortcuts-dialog.ui:202
+msgctxt "shortcut window"
+msgid "Find Next"
+msgstr "Növbətini tap"
+
+#: meld/resources/shortcuts-dialog.ui:208
+msgctxt "shortcut window"
+msgid "Find Previous"
+msgstr "Əvvəlkini tap"
+
+#: meld/resources/shortcuts-dialog.ui:214
+msgctxt "shortcut window"
+msgid "Replace"
+msgstr "Əvəz et"
+
+#: meld/resources/shortcuts-dialog.ui:220
+msgctxt "shortcut window"
+msgid "Go to line"
+msgstr "Sətrə get"
+
+#: meld/resources/shortcuts-dialog.ui:227
+msgctxt "shortcut window"
+msgid "File comparison"
+msgstr "Fayl müqayisəsi"
+
+#: meld/resources/shortcuts-dialog.ui:231
+msgctxt "shortcut window"
+msgid "Save current file"
+msgstr "Cari faylı saxla"
+
+#: meld/resources/shortcuts-dialog.ui:237
+msgctxt "shortcut window"
+msgid "Save current file to new path"
+msgstr "Cari faylı yeni yolda saxla"
+
+#: meld/resources/shortcuts-dialog.ui:243
+msgctxt "shortcut window"
+msgid "Save all files in comparison"
+msgstr "Müqayisədəki bütün faylları saxla"
+
+#: meld/resources/shortcuts-dialog.ui:249
+msgctxt "shortcut window"
+msgid "Previous conflict"
+msgstr "Əvvəlki ziddiyyət"
+
+#: meld/resources/shortcuts-dialog.ui:255
+msgctxt "shortcut window"
+msgid "Next conflict"
+msgstr "Növbəti ziddiyyət"
+
+#: meld/resources/shortcuts-dialog.ui:261
+msgctxt "shortcut window"
+msgid "Push change to left"
+msgstr "Dəyişikliyi sola ötür"
+
+#: meld/resources/shortcuts-dialog.ui:267
+msgctxt "shortcut window"
+msgid "Push change to right"
+msgstr "Dəyişikliyi sağa ötür"
+
+#: meld/resources/shortcuts-dialog.ui:273
+msgctxt "shortcut window"
+msgid "Pull change from left"
+msgstr "Dəyişikliyi soldan götür"
+
+#: meld/resources/shortcuts-dialog.ui:279
+msgctxt "shortcut window"
+msgid "Pull change from right"
+msgstr "Dəyişikliyi sağdan götür"
+
+#: meld/resources/shortcuts-dialog.ui:285
+msgctxt "shortcut window"
+msgid "Copy change above left"
+msgstr "Dəyişikliyi soldakının üstünə kopyala"
+
+#: meld/resources/shortcuts-dialog.ui:291
+msgctxt "shortcut window"
+msgid "Copy change below left"
+msgstr "Dəyişikliyi soldakının altına kopyala"
+
+#: meld/resources/shortcuts-dialog.ui:297
+msgctxt "shortcut window"
+msgid "Copy change above right"
+msgstr "Dəyişikliyi sağdakının üstünə kopyala"
+
+#: meld/resources/shortcuts-dialog.ui:303
+msgctxt "shortcut window"
+msgid "Copy change below right"
+msgstr "Dəyişikliyi sağdakının altına kopyala"
+
+#: meld/resources/shortcuts-dialog.ui:309 meld/resources/shortcuts-dialog.ui:360
+msgctxt "shortcut window"
+msgid "Delete change"
+msgstr "Dəyişikliyi sil"
+
+#: meld/resources/shortcuts-dialog.ui:315
+msgctxt "shortcut window"
+msgid "Show overview map"
+msgstr "İcmal xəritəsini göstər"
+
+#: meld/resources/shortcuts-dialog.ui:325
+msgctxt "shortcut window"
+msgid "Zoom in"
+msgstr "Yaxınlaşdır"
+
+#: meld/resources/shortcuts-dialog.ui:331
+msgctxt "shortcut window"
+msgid "Zoom out"
+msgstr "Uzaqlaşdır"
+
+#: meld/resources/shortcuts-dialog.ui:337
+msgctxt "shortcut window"
+msgid "Reset zoom"
+msgstr "Miqyası sıfırla"
+
+#: meld/resources/shortcuts-dialog.ui:344
+msgctxt "shortcut window"
+msgid "Folder comparison"
+msgstr "Qovluq müqayisəsi"
+
+#: meld/resources/shortcuts-dialog.ui:348
+msgctxt "shortcut window"
+msgid "Copy to left"
+msgstr "Sola kopyala"
+
+#: meld/resources/shortcuts-dialog.ui:354
+msgctxt "shortcut window"
+msgid "Copy to right"
+msgstr "Sağa kopyala"
+
+#: meld/resources/shortcuts-dialog.ui:366
+msgctxt "shortcut window"
+msgid "Expand the current folder"
+msgstr "Cari qovluğu aç"
+
+#: meld/resources/shortcuts-dialog.ui:372
+msgctxt "shortcut window"
+msgid "Collapse the current folder"
+msgstr "Cari qovluğu yığ"
+
+#: meld/resources/shortcuts-dialog.ui:379
+msgctxt "shortcut window"
+msgid "Version control"
+msgstr "Versiya idarəetməsi"
+
+#: meld/resources/shortcuts-dialog.ui:383
+msgctxt "shortcut window"
+msgid "Commit to version control"
+msgstr "Versiya idarəetməsinə kommit et"
+
+#: meld/resources/shortcuts-dialog.ui:389
+msgctxt "shortcut window"
+msgid "Show/hide console output"
+msgstr "Konsol çıxışını göstər/gizlət"
+
+#: meld/resources/ui/appwindow.ui:29
+msgid "Start a new comparison"
+msgstr "Yeni müqayisə başlat"
+
+#: meld/resources/ui/appwindow.ui:36
+msgid "Open a recent comparison"
+msgstr "Son müqayisəni aç"
+
+#: meld/resources/ui/appwindow.ui:52
+msgid "Go to the previous change"
+msgstr "Əvvəlki dəyişikliyə keç"
+
+#: meld/resources/ui/appwindow.ui:60
+msgid "Go to the next change"
+msgstr "Növbəti dəyişikliyə keç"
+
+#: meld/resources/ui/appwindow.ui:76
+msgid "Go to the previous conflict"
+msgstr "Əvvəlki ziddiyyətə keç"
+
+#: meld/resources/ui/appwindow.ui:84
+msgid "Go to the next conflict"
+msgstr "Növbəti ziddiyyətə keç"
+
+#: meld/resources/ui/appwindow.ui:103
+msgid "Version Filters"
+msgstr "Versiya süzgəcləri"
+
+#: meld/resources/ui/appwindow.ui:109
+msgid "File Filters"
+msgstr "Fayl süzgəcləri"
+
+#: meld/resources/ui/appwindow.ui:115
+msgid "Text Filters"
+msgstr "Mətn süzgəcləri"
+
+#: meld/resources/ui/appwindow.ui:121
+msgid "Display"
+msgstr "Göstərilmə"
+
+#: meld/resources/ui/appwindow.ui:177
+msgid "Save As…"
+msgstr "Fərqli saxla…"
+
+#: meld/resources/ui/appwindow.ui:181
+msgid "Save A_ll"
+msgstr "_Hamısını saxla"
+
+#: meld/resources/ui/appwindow.ui:185
+msgid "Revert Files…"
+msgstr "Faylları geri qaytar…"
+
+#: meld/resources/ui/appwindow.ui:189 meld/resources/ui/dirdiff.ui:431
+msgid "_Open Externally"
+msgstr "_Kənarda aç"
+
+#: meld/resources/ui/appwindow.ui:196
+msgid "Refresh Comparison"
+msgstr "Müqayisəni yenilə"
+
+#: meld/resources/ui/appwindow.ui:203
+msgid "_Find…"
+msgstr "_Tap…"
+
+#: meld/resources/ui/appwindow.ui:207
+msgid "_Replace…"
+msgstr "Ə_vəz et…"
+
+#: meld/resources/ui/appwindow.ui:213
+msgid "_View"
+msgstr "_Görünüş"
+
+#: meld/resources/ui/appwindow.ui:217
+msgid "Fullscreen"
+msgstr "Tam ekran"
+
+#: meld/resources/ui/appwindow.ui:221
+msgid "Overview Map"
+msgstr "İcmal xəritəsi"
+
+#: meld/resources/ui/appwindow.ui:225
+msgid "Version Control Console"
+msgstr "Versiya idarəetməsi konsolu"
+
+#: meld/resources/ui/appwindow.ui:229
+msgid "Lock Scrolling"
+msgstr "Sürüşdürməni kilidlə"
+
+#: meld/resources/ui/appwindow.ui:236
+msgid "Zoom In"
+msgstr "Yaxınlaşdır"
+
+#: meld/resources/ui/appwindow.ui:240
+msgid "Zoom Out"
+msgstr "Uzaqlaşdır"
+
+#: meld/resources/ui/appwindow.ui:244
+msgid "Reset Zoom"
+msgstr "Miqyası sıfırla"
+
+#: meld/resources/ui/appwindow.ui:251
+msgid "Swap Panes"
+msgstr "Panelləri dəyiş"
+
+#: meld/resources/ui/appwindow.ui:257
+msgid "_Comparison"
+msgstr "_Müqayisə"
+
+#: meld/resources/ui/appwindow.ui:259
+msgid "_Stop"
+msgstr "_Dayandır"
+
+#: meld/resources/ui/appwindow.ui:265
+msgid "Merge All from _Left"
+msgstr "Hamısını _soldan birləşdir"
+
+#: meld/resources/ui/appwindow.ui:269
+msgid "Merge All from _Right"
+msgstr "Hamısını s_ağdan birləşdir"
+
+#: meld/resources/ui/appwindow.ui:273
+msgid "Merge _All"
+msgstr "_Hamısını birləşdir"
+
+#: meld/resources/ui/appwindow.ui:280
+msgid "Format as _Patch…"
+msgstr "_Yamaq kimi formatla…"
+
+#: meld/resources/ui/appwindow.ui:289
+msgid "_Preferences"
+msgstr "_Seçimlər"
+
+#: meld/resources/ui/appwindow.ui:293
+msgid "Keyboard Shortcuts"
+msgstr "Klaviatura qısayolları"
+
+#: meld/resources/ui/appwindow.ui:297
+msgid "_Help"
+msgstr "_Kömək"
+
+#: meld/resources/ui/appwindow.ui:301
+msgid "_About Meld"
+msgstr "Meld _haqqında"
+
+#: meld/resources/ui/appwindow.ui:317 meld/resources/ui/preferences.ui:123
+msgid "Show whitespace"
+msgstr "Boşluqları göstər"
+
+#: meld/resources/ui/appwindow.ui:325
+msgid "Text wrapping"
+msgstr "Mətnin növbəti sətrə keçirilməsi"
+
+#: meld/resources/ui/appwindow.ui:332
+msgid "File Status"
+msgstr "Fayl vəziyyəti"
+
+#: meld/resources/ui/appwindow.ui:334
+msgid "Same"
+msgstr "Eyni"
+
+#: meld/resources/ui/appwindow.ui:338
+msgid "New"
+msgstr "Yeni"
+
+#: meld/resources/ui/appwindow.ui:342 meld/resources/ui/appwindow.ui:365 meld/vc/_vc.py:93
+msgid "Modified"
+msgstr "Dəyişdirilib"
+
+#: meld/resources/ui/appwindow.ui:352
+msgid "Ignore Filename Case"
+msgstr "Fayl adında registri nəzərə alma"
+
+#: meld/resources/ui/appwindow.ui:356
+msgid "Normalize Unicode Paths"
+msgstr "Unicode yolları normallaşdır"
+
+#: meld/resources/ui/appwindow.ui:369
+msgid "Normal"
+msgstr "Normal"
+
+#: meld/resources/ui/appwindow.ui:373 meld/vc/_vc.py:87
+msgid "Unversioned"
+msgstr "Versiyasız"
+
+#: meld/resources/ui/appwindow.ui:377 meld/vc/_vc.py:86
+msgid "Ignored"
+msgstr "Nəzərə alınmayan"
+
+#: meld/resources/ui/appwindow.ui:384
+msgid "Flatten Folders"
+msgstr "Qovluqları düz siyahı et"
+
+#: meld/resources/ui/column-list.ui:8
+msgid "Move Up"
+msgstr "Yuxarı köçür"
+
+#: meld/resources/ui/column-list.ui:12
+msgid "Move Down"
+msgstr "Aşağı köçür"
+
+#: meld/resources/ui/commit-dialog.ui:6
+msgid "Commit Files"
+msgstr "Faylları kommit et"
+
+#: meld/resources/ui/commit-dialog.ui:15
+msgid "Changed Files"
+msgstr "Dəyişmiş fayllar"
+
+#: meld/resources/ui/commit-dialog.ui:36
+msgid "Log Message"
+msgstr "Jurnal mesajı"
+
+#: meld/resources/ui/commit-dialog.ui:65
+msgid "Previous logs:"
+msgstr "Əvvəlki jurnallar:"
+
+#: meld/resources/ui/commit-dialog.ui:85 meld/resources/ui/patch-dialog.ui:83 meld/resources/ui/push-dialog.ui:12 meld/resources/ui/revert-dialog.ui:10 meld/resources/ui/save-confirm-dialog.ui:15 meld/dirdiff.py:1292 meld/iohelpers.py:70 meld/vcview.py:801
+msgid "_Cancel"
+msgstr "İ_mtina et"
+
+#: meld/resources/ui/commit-dialog.ui:86
+msgid "Co_mmit"
+msgstr "_Kommit et"
+
+#: meld/resources/ui/dirdiff-actions.ui:15
+msgid "Copy to left"
+msgstr "Sola kopyala"
+
+#: meld/resources/ui/dirdiff-actions.ui:31
+msgid "Copy to right"
+msgstr "Sağa kopyala"
+
+#: meld/resources/ui/dirdiff-actions.ui:49
+msgid "Delete selected"
+msgstr "Seçilmişi sil"
+
+#: meld/resources/ui/dirdiff.ui:33 meld/resources/ui/dirdiff.ui:66 meld/resources/ui/dirdiff.ui:99 meld/resources/ui/vcview.ui:122
+msgid "Select Folder"
+msgstr "Qovluq seçin"
+
+#: meld/resources/ui/dirdiff.ui:34 meld/resources/ui/dirdiff.ui:67 meld/resources/ui/dirdiff.ui:100
+msgid "Select folder to open in this pane"
+msgstr "Bu paneldə açılacaq qovluğu seçin"
+
+#: meld/resources/ui/dirdiff.ui:41
+msgid "Folder 1"
+msgstr "Qovluq 1"
+
+#: meld/resources/ui/dirdiff.ui:74
+msgid "Folder 2"
+msgstr "Qovluq 2"
+
+#: meld/resources/ui/dirdiff.ui:107
+msgid "Folder 3"
+msgstr "Qovluq 3"
+
+#: meld/resources/ui/dirdiff.ui:387
+msgid "_Compare Selected Files"
+msgstr "Seçilmiş faylları _müqayisə et"
+
+#: meld/resources/ui/dirdiff.ui:394
+msgid "_Mark Selected File"
+msgstr "Seçilmiş faylı _işarələ"
+
+#: meld/resources/ui/dirdiff.ui:398
+msgid "Compare _with Marked File"
+msgstr "İşarələnmiş _faylla müqayisə et"
+
+#: meld/resources/ui/dirdiff.ui:405
+msgid "Copy to _Left"
+msgstr "_Sola kopyala"
+
+#: meld/resources/ui/dirdiff.ui:409
+msgid "Copy to _Right"
+msgstr "S_ağa kopyala"
+
+#: meld/resources/ui/dirdiff.ui:413
+msgid "_Delete Selected"
+msgstr "Seçilmişi _sil"
+
+#: meld/resources/ui/dirdiff.ui:420
+msgid "Collapse Recursively"
+msgstr "Rekursiv yığ"
+
+#: meld/resources/ui/dirdiff.ui:424
+msgid "Expand Recursively"
+msgstr "Rekursiv aç"
+
+#: meld/resources/ui/dirdiff.ui:435
+msgid "_Copy File Paths"
+msgstr "Fayl yollarını _kopyala"
+
+#: meld/resources/ui/encoding-selector.ui:21
+msgid "Search text encoding…"
+msgstr "Mətn kodlaşdırmasını axtar…"
+
+#: meld/resources/ui/filediff-actions.ui:15
+msgid "Push current change to the left"
+msgstr "Cari dəyişikliyi sola ötür"
+
+#: meld/resources/ui/filediff-actions.ui:31
+msgid "Push current change to the right"
+msgstr "Cari dəyişikliyi sağa ötür"
+
+#: meld/resources/ui/filediff-actions.ui:49
+msgid "Copy chunks"
+msgstr "Hissələri kopyala"
+
+#: meld/resources/ui/filediff-actions.ui:64
+msgid "Delete change"
+msgstr "Dəyişikliyi sil"
+
+#: meld/resources/ui/filediff-menus.ui:8
+msgid "Copy change above the left chunk"
+msgstr "Dəyişikliyi sol hissənin üstünə kopyala"
+
+#: meld/resources/ui/filediff-menus.ui:12
+msgid "Copy change below the left chunk"
+msgstr "Dəyişikliyi sol hissənin altına kopyala"
+
+#: meld/resources/ui/filediff-menus.ui:16
+msgid "Copy change above the right chunk"
+msgstr "Dəyişikliyi sağ hissənin üstünə kopyala"
+
+#: meld/resources/ui/filediff-menus.ui:20
+msgid "Copy change below the right chunk"
+msgstr "Dəyişikliyi sağ hissənin altına kopyala"
+
+#: meld/resources/ui/filediff-menus.ui:29
+msgid "_Undo"
+msgstr "_Geri qaytar"
+
+#: meld/resources/ui/filediff-menus.ui:33
+msgid "_Redo"
+msgstr "_Təkrarla"
+
+#: meld/resources/ui/filediff-menus.ui:40
+msgid "Cu_t"
+msgstr "_Kəs"
+
+#: meld/resources/ui/filediff-menus.ui:44
+msgid "_Copy"
+msgstr "_Kopyala"
+
+#: meld/resources/ui/filediff-menus.ui:48
+msgid "_Paste"
+msgstr "_Yapışdır"
+
+#: meld/resources/ui/filediff-menus.ui:55 meld/resources/ui/imagediff.ui:140 meld/resources/ui/path-label.ui:53
+msgid "Open Containing Folder"
+msgstr "Yerləşdiyi qovluğu aç"
+
+#: meld/resources/ui/filediff-menus.ui:59 meld/resources/ui/imagediff.ui:144
+msgid "Copy Full Path"
+msgstr "Tam yolu kopyala"
+
+#: meld/resources/ui/filediff-menus.ui:66
+msgid "Add Synchronization Point"
+msgstr "Eyniləşdirmə nöqtəsi əlavə et"
+
+#: meld/resources/ui/filediff-menus.ui:71
+msgid "Move Synchronization Point"
+msgstr "Eyniləşdirmə nöqtəsini köçür"
+
+#: meld/resources/ui/filediff-menus.ui:76
+msgid "Match Synchronization Point"
+msgstr "Eyniləşdirmə nöqtəsini uyğunlaşdır"
+
+#: meld/resources/ui/filediff-menus.ui:81
+msgid "Remove Synchronization Point"
+msgstr "Eyniləşdirmə nöqtəsini sil"
+
+#: meld/resources/ui/filediff-menus.ui:86
+msgid "Clear Synchronization Points"
+msgstr "Eyniləşdirmə nöqtələrini təmizlə"
+
+#: meld/resources/ui/filediff-menus.ui:94
+msgid "Copy Up"
+msgstr "Yuxarı kopyala"
+
+#: meld/resources/ui/filediff-menus.ui:98
+msgid "Copy Down"
+msgstr "Aşağı kopyala"
+
+#: meld/resources/ui/filediff.ui:26 meld/resources/ui/filediff.ui:82 meld/resources/ui/filediff.ui:138
+msgid "This file can not be written to. You may click here to unlock this file and make changes anyway, but these changes must be saved to a new file."
+msgstr "Bu fayla yazmaq olmur. Faylın kilidini açıb yenə də dəyişiklik etmək üçün buraya klikləyə bilərsiniz, amma bu dəyişikliklər yeni faylda saxlanılmalıdır."
+
+#: meld/resources/ui/filediff.ui:38 meld/resources/ui/filediff.ui:94 meld/resources/ui/filediff.ui:150
+msgid "Save file in this pane"
+msgstr "Bu paneldəki faylı saxla"
+
+#: meld/resources/ui/filediff.ui:56 meld/resources/ui/filediff.ui:112 meld/resources/ui/filediff.ui:168
+msgid "Select File"
+msgstr "Fayl seçin"
+
+#: meld/resources/ui/filediff.ui:57 meld/resources/ui/filediff.ui:113 meld/resources/ui/filediff.ui:169
+msgid "Open file in this pane"
+msgstr "Bu paneldə fayl aç"
+
+#: meld/resources/ui/filediff.ui:63
+msgid "File 3"
+msgstr "Fayl 3"
+
+#: meld/resources/ui/filediff.ui:119
+msgid "File 2"
+msgstr "Fayl 2"
+
+#: meld/resources/ui/filediff.ui:175
+msgid "File 1"
+msgstr "Fayl 1"
+
+#: meld/resources/ui/filter-list.ui:34
+msgid "Active"
+msgstr "Aktiv"
+
+#. Create icon and filename CellRenderer
+#: meld/resources/ui/filter-list.ui:48 meld/resources/ui/vcview.ui:182 meld/dirdiff.py:633
+msgid "Name"
+msgstr "Ad"
+
+#: meld/resources/ui/filter-list.ui:62
+msgid "Pattern"
+msgstr "Naxış"
+
+#: meld/resources/ui/filter-list.ui:93
+msgid "Add new filter"
+msgstr "Yeni süzgəc əlavə et"
+
+#: meld/resources/ui/filter-list.ui:94 meld/resources/ui/vcview.ui:285
+msgid "_Add"
+msgstr "_Əlavə et"
+
+#: meld/resources/ui/filter-list.ui:102
+msgid "Remove selected filter"
+msgstr "Seçilmiş süzgəci sil"
+
+#: meld/resources/ui/filter-list.ui:103 meld/resources/ui/vcview.ui:293 meld/vcview.py:802
+msgid "_Remove"
+msgstr "_Sil"
+
+#: meld/resources/ui/filter-list.ui:116
+msgid "Move item up"
+msgstr "Elementi yuxarı köçür"
+
+#: meld/resources/ui/filter-list.ui:117
+msgid "Move _Up"
+msgstr "_Yuxarı köçür"
+
+#: meld/resources/ui/filter-list.ui:125
+msgid "Move item down"
+msgstr "Elementi aşağı köçür"
+
+#: meld/resources/ui/filter-list.ui:126
+msgid "Move _Down"
+msgstr "_Aşağı köçür"
+
+#: meld/resources/ui/findbar.ui:12
+msgid "Previous Result"
+msgstr "Əvvəlki nəticə"
+
+#: meld/resources/ui/findbar.ui:24
+msgid "Next Result"
+msgstr "Növbəti nəticə"
+
+#: meld/resources/ui/findbar.ui:45
+msgid "Find"
+msgstr "Tap"
+
+#: meld/resources/ui/findbar.ui:59
+msgid "Replace"
+msgstr "Əvəz et"
+
+#: meld/resources/ui/findbar.ui:77
+msgid "_Match case"
+msgstr "_Registri nəzərə al"
+
+#: meld/resources/ui/findbar.ui:84
+msgid "Who_le word"
+msgstr "_Bütöv söz"
+
+#: meld/resources/ui/findbar.ui:92
+msgid "Regular e_xpression"
+msgstr "_Müntəzəm ifadə"
+
+#: meld/resources/ui/findbar.ui:117
+msgid "Wrapped"
+msgstr "Əvvələ qayıdıldı"
+
+#: meld/resources/ui/findbar.ui:130
+msgid "Replace _All"
+msgstr "_Hamısını əvəz et"
+
+#: meld/resources/ui/findbar.ui:144 meld/dirdiff.py:1294
+msgid "_Replace"
+msgstr "_Əvəz et"
+
+#: meld/resources/ui/findbar.ui:160
+msgid "Switch between Find and Find-and-Replace"
+msgstr "“Tap” ilə “Tap və əvəz et” arasında keç"
+
+#: meld/resources/ui/language-selector.ui:21
+msgid "Search highlight mode…"
+msgstr "Vurğulama rejimi axtar…"
+
+#: meld/resources/ui/new-diff-tab.ui:13 meld/newdifftab.py:49
+msgid "New comparison"
+msgstr "Yeni müqayisə"
+
+#: meld/resources/ui/new-diff-tab.ui:50
+msgid "File"
+msgstr "Fayl"
+
+#: meld/resources/ui/new-diff-tab.ui:81
+msgid "Folder"
+msgstr "Qovluq"
+
+#: meld/resources/ui/new-diff-tab.ui:110
+msgid "Version control"
+msgstr "Versiya idarəetməsi"
+
+#: meld/resources/ui/new-diff-tab.ui:159 meld/resources/ui/new-diff-tab.ui:264
+msgid "_3-way comparison"
+msgstr "_3-tərəfli müqayisə"
+
+#: meld/resources/ui/new-diff-tab.ui:173
+msgid "Select First File"
+msgstr "Birinci faylı seçin"
+
+#: meld/resources/ui/new-diff-tab.ui:185
+msgid "Select Second File"
+msgstr "İkinci faylı seçin"
+
+#: meld/resources/ui/new-diff-tab.ui:198
+msgid "Select Third File"
+msgstr "Üçüncü faylı seçin"
+
+#: meld/resources/ui/new-diff-tab.ui:229
+msgid "Select First Folder"
+msgstr "Birinci qovluğu seçin"
+
+#: meld/resources/ui/new-diff-tab.ui:241
+msgid "Select Second Folder"
+msgstr "İkinci qovluğu seçin"
+
+#: meld/resources/ui/new-diff-tab.ui:254
+msgid "Select Third Folder"
+msgstr "Üçüncü qovluğu seçin"
+
+#: meld/resources/ui/new-diff-tab.ui:297
+msgid "Select Version-controlled Folder"
+msgstr "Versiya idarəetməsindəki qovluğu seçin"
+
+#: meld/resources/ui/new-diff-tab.ui:326
+msgid "_Blank comparison"
+msgstr "_Boş müqayisə"
+
+#: meld/resources/ui/new-diff-tab.ui:336
+msgid "C_ompare"
+msgstr "_Müqayisə et"
+
+#: meld/resources/ui/patch-dialog.ui:5
+msgid "Format as Patch"
+msgstr "Yamaq kimi formatla"
+
+#: meld/resources/ui/patch-dialog.ui:20
+msgid "Use differences between:"
+msgstr "Bunlar arasındakı fərqlərdən istifadə et:"
+
+#: meld/resources/ui/patch-dialog.ui:30
+msgid "Left and middle panes"
+msgstr "Sol və orta panellər"
+
+#: meld/resources/ui/patch-dialog.ui:38
+msgid "Middle and right panes"
+msgstr "Orta və sağ panellər"
+
+#: meld/resources/ui/patch-dialog.ui:48
+msgid "_Reverse patch direction"
+msgstr "Yamağın istiqamətini _tərsinə çevir"
+
+#: meld/resources/ui/patch-dialog.ui:76
+msgid "Copy to Clipboard"
+msgstr "Mübadilə buferinə kopyala"
+
+#: meld/resources/ui/patch-dialog.ui:92 meld/patchdialog.py:140
+msgid "Save Patch"
+msgstr "Yamağı saxla"
+
+#: meld/resources/ui/path-label.ui:20
+msgid "Path"
+msgstr "Yol"
+
+#: meld/resources/ui/path-label.ui:45
+msgid "Copy Path"
+msgstr "Yolu kopyala"
+
+#: meld/resources/ui/path-label.ui:47
+msgid "Copy the full path"
+msgstr "Tam yolu kopyala"
+
+#: meld/resources/ui/path-label.ui:55
+msgid "View the folder in file manager"
+msgstr "Qovluğa fayl idarəçisində bax"
+
+#: meld/resources/ui/preferences.ui:10
+msgid "Editor"
+msgstr "Redaktor"
+
+#: meld/resources/ui/preferences.ui:14
+msgid "Appearance"
+msgstr "Görünüş"
+
+#: meld/resources/ui/preferences.ui:17
+msgid "Interface Style"
+msgstr "İnterfeys üslubu"
+
+#: meld/resources/ui/preferences.ui:34
+msgid "Use Custom Font"
+msgstr "Fərdi şriftdən istifadə et"
+
+#: meld/resources/ui/preferences.ui:35
+msgid "Choose a font different to the system default monospace font"
+msgstr "Sistemin standart sabit enli şriftindən fərqli şrift seçin"
+
+#: meld/resources/ui/preferences.ui:43
+msgid "Font"
+msgstr "Şrift"
+
+#: meld/resources/ui/preferences.ui:44
+msgid "The font used within the editor"
+msgstr "Redaktorda istifadə olunan şrift"
+
+#: meld/resources/ui/preferences.ui:59
+msgid "Use Syntax Highlighting"
+msgstr "Sintaksis vurğulamasından istifadə et"
+
+#: meld/resources/ui/preferences.ui:67
+msgid "Color Scheme"
+msgstr "Rəng sxemi"
+
+#: meld/resources/ui/preferences.ui:86
+msgid "Wrap Text"
+msgstr "Mətni növbəti sətrə keçir"
+
+#: meld/resources/ui/preferences.ui:87
+msgid "How text should be wrapped when wider than the pane"
+msgstr "Mətn paneldən enli olanda növbəti sətrə necə keçirilməlidir"
+
+#: meld/resources/ui/preferences.ui:107
+msgid "Highlight Current Line"
+msgstr "Cari sətri vurğula"
+
+#: meld/resources/ui/preferences.ui:108
+msgid "Make the current line stand out with highlights"
+msgstr "Cari sətri vurğulayaraq fərqləndir"
+
+#: meld/resources/ui/preferences.ui:113
+msgid "Show Line Numbers"
+msgstr "Sətir nömrələrini göstər"
+
+#: meld/resources/ui/preferences.ui:114
+msgid "Display line numbers next to each line of text"
+msgstr "Hər mətn sətrinin yanında sətir nömrələrini göstər"
+
+#: meld/resources/ui/preferences.ui:130
+msgid "Indentation"
+msgstr "Girinti"
+
+#: meld/resources/ui/preferences.ui:133
+msgid "Tab character"
+msgstr "Tab simvolu"
+
+#: meld/resources/ui/preferences.ui:134
+msgid "The character to be inserted for Tab"
+msgstr "Tab üçün daxil ediləcək simvol"
+
+#: meld/resources/ui/preferences.ui:149
+msgid "_Indentation Size"
+msgstr "_Girinti ölçüsü"
+
+#: meld/resources/ui/preferences.ui:150
+msgid "The number of characters to indent"
+msgstr "Girinti üçün simvolların sayı"
+
+#: meld/resources/ui/preferences.ui:167
+msgid "Code Overview"
+msgstr "Kod icmalı"
+
+#: meld/resources/ui/preferences.ui:170
+msgid "Show overview map"
+msgstr "İcmal xəritəsini göstər"
+
+#: meld/resources/ui/preferences.ui:177
+msgid "External Editor"
+msgstr "Xarici redaktor"
+
+#: meld/resources/ui/preferences.ui:181
+msgid "Use custom text editor"
+msgstr "Fərdi mətn redaktorundan istifadə et"
+
+#: meld/resources/ui/preferences.ui:182
+msgid "Choose an external text editor different to the system default"
+msgstr "Sistemin standart redaktorundan fərqli xarici mətn redaktoru seçin"
+
+#: meld/resources/ui/preferences.ui:190
+msgid "Custom Editor Command"
+msgstr "Fərdi redaktor əmri"
+
+#: meld/resources/ui/preferences.ui:201
+msgid "Folder Comparison"
+msgstr "Qovluq müqayisəsi"
+
+#: meld/resources/ui/preferences.ui:205
+msgid "Comparison Options"
+msgstr "Müqayisə seçimləri"
+
+#: meld/resources/ui/preferences.ui:209
+msgid "Compare files based only on size and timestamp"
+msgstr "Faylları yalnız ölçü və vaxt möhürünə görə müqayisə et"
+
+#: meld/resources/ui/preferences.ui:217
+msgid "Timestamp resolution"
+msgstr "Vaxt möhürünün dəqiqliyi"
+
+#: meld/resources/ui/preferences.ui:251
+msgid "Enabling text filters will make comparing large files much slower"
+msgstr "Mətn süzgəclərinin aktivləşdirilməsi böyük faylların müqayisəsini xeyli yavaşladacaq"
+
+#: meld/resources/ui/preferences.ui:258
+msgid "Visible Columns"
+msgstr "Görünən sütunlar"
+
+#: meld/resources/ui/preferences.ui:274
+msgid "Version Control"
+msgstr "Versiya idarəetməsi"
+
+#: meld/resources/ui/preferences.ui:278
+msgid "Version Comparisons"
+msgstr "Versiya müqayisələri"
+
+#: meld/resources/ui/preferences.ui:282
+msgid "Order when Comparing File Revisions"
+msgstr "Fayl versiyalarını müqayisə edəndə sıra"
+
+#: meld/resources/ui/preferences.ui:297
+msgid "Order when Merging Files"
+msgstr "Faylları birləşdirəndə sıra"
+
+#: meld/resources/ui/preferences.ui:314
+msgid "Commit Message"
+msgstr "Kommit mesajı"
+
+#: meld/resources/ui/preferences.ui:317
+msgid "Show right margin"
+msgstr "Sağ kənarı göstər"
+
+#: meld/resources/ui/preferences.ui:322
+msgid "Margin position"
+msgstr "Kənarın mövqeyi"
+
+#: meld/resources/ui/preferences.ui:336
+msgid "Automatically _break lines at right margin on commit"
+msgstr "Kommit zamanı sətirləri sağ kənarda avtomatik _böl"
+
+#: meld/resources/ui/preferences.ui:346
+msgid "Filters"
+msgstr "Süzgəclər"
+
+#: meld/resources/ui/preferences.ui:350
+msgid "Filename filters"
+msgstr "Fayl adı süzgəcləri"
+
+#. Translators: 'filter out' refers to removing matched files and folders from the display
+#: meld/resources/ui/preferences.ui:351
+msgid "When performing directory comparisons, you may filter out files and directories by name. Each pattern is a list of shell style wildcards separated by spaces."
+msgstr "Kataloq müqayisəsində faylları və kataloqları adına görə süzgəcdən keçirə bilərsiniz. Hər şablon boşluqla ayrılmış qabıq üslublu əvəzedici işarələrin siyahısıdır."
+
+#: meld/resources/ui/preferences.ui:362
+msgid "Change trimming"
+msgstr "Dəyişikliklərin kəsilməsi"
+
+#: meld/resources/ui/preferences.ui:365
+msgid "Trim blank line differences from the start and end of changes"
+msgstr "Dəyişikliklərin əvvəlindəki və sonundakı boş sətir fərqlərini kəs"
+
+#: meld/resources/ui/preferences.ui:366
+msgid "Removing blank lines can simplify comparisons, and can combine with text filters to fully remove changes."
+msgstr "Boş sətirlərin silinməsi müqayisəni sadələşdirə bilər və mətn süzgəcləri ilə birlikdə dəyişiklikləri tamamilə aradan qaldıra bilər."
+
+#: meld/resources/ui/preferences.ui:373
+msgid "Text filters"
+msgstr "Mətn süzgəcləri"
+
+#: meld/resources/ui/preferences.ui:374
+msgid "When performing file comparisons, you may ignore certain types of changes. Each pattern here is a python regular expression which replaces matching text with the empty string before comparison is performed. If the expression contains groups, only the groups are replaced. See the user manual for more details."
+msgstr "Fayl müqayisəsində müəyyən növ dəyişiklikləri nəzərə almaya bilərsiniz. Buradakı hər şablon python müntəzəm ifadəsidir və müqayisədən əvvəl uyğun mətni boş sətirlə əvəz edir. İfadədə qruplar varsa, yalnız qruplar əvəz olunur. Ətraflı məlumat üçün istifadəçi təlimatına baxın."
+
+#: meld/resources/ui/push-dialog.ui:6
+msgid "Push local commits to remote?"
+msgstr "Yerli kommitlər uzaq depoya ötürülsün?"
+
+#: meld/resources/ui/push-dialog.ui:7
+msgid "The commits to be pushed are determined by your version control system."
+msgstr "Ötürüləcək kommitləri versiya idarəetmə sisteminiz müəyyən edir."
+
+#: meld/resources/ui/push-dialog.ui:13
+msgid "_Push commits"
+msgstr "Kommitləri _ötür"
+
+#: meld/resources/ui/recent-selector.ui:29
+msgid "Search recent comparisons…"
+msgstr "Son müqayisələri axtar…"
+
+#: meld/resources/ui/recent-selector.ui:56
+msgid "_Open"
+msgstr "_Aç"
+
+#: meld/resources/ui/revert-dialog.ui:6
+msgid "Discard unsaved changes to documents?"
+msgstr "Sənədlərdəki saxlanılmamış dəyişikliklər ləğv edilsin?"
+
+#: meld/resources/ui/revert-dialog.ui:7
+msgid "Changes made to the following documents will be permanently lost:"
+msgstr "Bu sənədlərdəki dəyişikliklər həmişəlik itəcək:"
+
+#: meld/resources/ui/revert-dialog.ui:18 meld/resources/ui/save-confirm-dialog.ui:16
+msgid "_Discard"
+msgstr "_Ləğv et"
+
+#: meld/resources/ui/save-confirm-dialog.ui:6
+msgid "Save changes to documents before closing?"
+msgstr "Bağlamazdan əvvəl sənədlərdəki dəyişikliklər saxlanılsın?"
+
+#: meld/resources/ui/save-confirm-dialog.ui:7
+msgid "Open documents contain unsaved changes. Changes which are not saved will be permanently lost."
+msgstr "Açıq sənədlərdə saxlanılmamış dəyişikliklər var. Saxlanılmayan dəyişikliklər həmişəlik itəcək."
+
+#: meld/resources/ui/save-confirm-dialog.ui:17
+msgid "_Save"
+msgstr "_Saxla"
+
+#: meld/resources/ui/vcview.ui:11
+msgid "Commit changes to version control"
+msgstr "Dəyişiklikləri versiya idarəetməsinə kommit et"
+
+#: meld/resources/ui/vcview.ui:14
+msgid "Commit…"
+msgstr "Kommit et…"
+
+#: meld/resources/ui/vcview.ui:28
+msgid "Pull remote changes to the local repository"
+msgstr "Uzaq dəyişiklikləri yerli depoya götür"
+
+#: meld/resources/ui/vcview.ui:39
+msgid "Push local changes to remote"
+msgstr "Yerli dəyişiklikləri uzaq depoya ötür"
+
+#: meld/resources/ui/vcview.ui:58
+msgid "Add to version control"
+msgstr "Versiya idarəetməsinə əlavə et"
+
+#: meld/resources/ui/vcview.ui:69
+msgid "Remove staged changes"
+msgstr "Hazırlanmış dəyişiklikləri sil"
+
+#: meld/resources/ui/vcview.ui:80
+msgid "Remove from version control"
+msgstr "Versiya idarəetməsindən sil"
+
+#: meld/resources/ui/vcview.ui:91
+msgid "Revert working copy to original state"
+msgstr "İş nüsxəsini ilkin vəziyyətinə qaytar"
+
+#: meld/resources/ui/vcview.ui:102
+msgid "Mark as resolved in version control"
+msgstr "Versiya idarəetməsində həll edilmiş kimi işarələ"
+
+#: meld/resources/ui/vcview.ui:123
+msgid "Open version controlled folder in this pane"
+msgstr "Bu paneldə versiya idarəetməsindəki qovluğu aç"
+
+#: meld/resources/ui/vcview.ui:130
+msgid "Unknown folder"
+msgstr "Naməlum qovluq"
+
+#: meld/resources/ui/vcview.ui:194
+msgid "Location"
+msgstr "Yer"
+
+#: meld/resources/ui/vcview.ui:203
+msgid "Status"
+msgstr "Vəziyyət"
+
+#: meld/resources/ui/vcview.ui:212
+msgid "Extra"
+msgstr "Əlavə"
+
+#: meld/resources/ui/vcview.ui:236
+msgid "Console output"
+msgstr "Konsol çıxışı"
+
+#: meld/resources/ui/vcview.ui:265
+msgid "_Clear"
+msgstr "_Təmizlə"
+
+#: meld/resources/ui/vcview.ui:274
+msgid "_Compare"
+msgstr "_Müqayisə et"
+
+#: meld/resources/ui/vcview.ui:278
+msgid "Co_mmit…"
+msgstr "_Kommit et…"
+
+#: meld/resources/ui/vcview.ui:289
+msgid "_Unstage"
+msgstr "_Hazırlıqdan çıxar"
+
+#: meld/resources/ui/vcview.ui:297
+msgid "Re_vert"
+msgstr "_Geri qaytar"
+
+#: meld/resources/ui/vcview.ui:301
+msgid "Delete"
+msgstr "Sil"
+
+#: meld/resources/ui/vcview.ui:308
+msgid "Resolve Conflict"
+msgstr "Ziddiyyəti həll et"
+
+#: meld/const.py:40
+msgid "UNIX (LF)"
+msgstr "UNIX (LF)"
+
+#: meld/const.py:41
+msgid "DOS/Windows (CR-LF)"
+msgstr "DOS/Windows (CR-LF)"
+
+#: meld/const.py:42
+msgid "Mac OS (CR)"
+msgstr "Mac OS (CR)"
+
+#. Create file size CellRenderer
+#: meld/dirdiff.py:655 meld/ui/columnlist.py:43
+msgid "Size"
+msgstr "Ölçü"
+
+#. Create date-time CellRenderer
+#: meld/dirdiff.py:663 meld/ui/columnlist.py:44
+msgid "Modification time"
+msgstr "Dəyişdirilmə vaxtı"
+
+#. Create ISO-format date-time CellRenderer
+#: meld/dirdiff.py:671 meld/ui/columnlist.py:45
+msgid "Modification time (ISO)"
+msgstr "Dəyişdirilmə vaxtı (ISO)"
+
+#. Create permissions CellRenderer
+#: meld/dirdiff.py:679 meld/ui/columnlist.py:46
+msgid "Permissions"
+msgstr "İcazələr"
+
+#: meld/dirdiff.py:931
+#, python-brace-format
+msgid "{folder_name} (scanning…)"
+msgstr "{folder_name} (skan edilir…)"
+
+#: meld/dirdiff.py:964 meld/dirdiff.py:994
+#, python-brace-format
+msgid "Scanning {folder}"
+msgstr "{folder} skan edilir"
+
+#: meld/dirdiff.py:1133
+msgid "Done"
+msgstr "Hazırdır"
+
+#: meld/dirdiff.py:1145
+#, python-brace-format
+msgid "Folder {} is being compared to itself"
+msgstr "{} qovluğu özü ilə müqayisə edilir"
+
+#: meld/dirdiff.py:1153
+msgid "Folders have no differences"
+msgstr "Qovluqlarda fərq yoxdur"
+
+#: meld/dirdiff.py:1154
+msgid "Contents of scanned files in folders are identical."
+msgstr "Qovluqlardakı skan edilmiş faylların məzmunu eynidir."
+
+#: meld/dirdiff.py:1156
+msgid "Scanned files in folders appear identical, but contents have not been scanned."
+msgstr "Qovluqlardakı skan edilmiş fayllar eyni görünür, amma məzmun skan edilməyib."
+
+#: meld/dirdiff.py:1160
+msgid "File filters are in use, so not all files have been scanned."
+msgstr "Fayl süzgəclərindən istifadə olunur, ona görə bütün fayllar skan edilməyib."
+
+#: meld/dirdiff.py:1163
+msgid "Text filters are in use and may be masking content differences."
+msgstr "Mətn süzgəclərindən istifadə olunur və onlar məzmun fərqlərini gizlədə bilər."
+
+#: meld/dirdiff.py:1179 meld/filediff.py:2172
+msgid "Hide"
+msgstr "Gizlət"
+
+#: meld/dirdiff.py:1181 meld/filediff.py:2174 meld/filediff.py:2204 meld/filediff.py:2206 meld/filediff.py:2230 meld/ui/msgarea.py:139 meld/ui/msgarea.py:151
+msgid "Hi_de"
+msgstr "_Gizlət"
+
+#: meld/dirdiff.py:1192
+msgid "Multiple errors occurred while scanning this folder"
+msgstr "Bu qovluğu skan edərkən bir neçə xəta baş verdi"
+
+#: meld/dirdiff.py:1193
+msgid "Files with invalid encodings found"
+msgstr "Yararsız kodlaşdırmalı fayllar tapıldı"
+
+#: meld/dirdiff.py:1196
+msgid "Some files were in an incorrect encoding. The names are something like:"
+msgstr "Bəzi faylların kodlaşdırması yanlış idi. Adları təxminən belədir:"
+
+#: meld/dirdiff.py:1198
+msgid "Files hidden by case insensitive comparison"
+msgstr "Registrə həssas olmayan müqayisənin gizlətdiyi fayllar"
+
+#: meld/dirdiff.py:1201
+msgid "You are running a case insensitive comparison on a case sensitive filesystem. The following files in this folder are hidden:"
+msgstr "Registrə həssas fayl sistemində registrə həssas olmayan müqayisə aparırsınız. Bu qovluqda bu fayllar gizlidir:"
+
+#: meld/dirdiff.py:1205
+msgid "Files had mismatched leading or trailing whitespace"
+msgstr "Faylların başındakı və ya sonundakı boşluqlar uyğun gəlmirdi"
+
+#: meld/dirdiff.py:1208
+msgid "This comparison found some files that differed only in leading or trailing whitespace. Their names appear as:"
+msgstr "Bu müqayisə yalnız başındakı və ya sonundakı boşluqlarla fərqlənən bəzi fayllar tapdı. Adları belə görünür:"
+
+#: meld/dirdiff.py:1219
+#, python-brace-format
+msgid "“{first_file}” hidden by “{second_file}”"
+msgstr "“{first_file}” “{second_file}” tərəfindən gizlədilib"
+
+#: meld/dirdiff.py:1303
+#, python-format
+msgid "Replace folder “%s”?"
+msgstr "“%s” qovluğu əvəz edilsin?"
+
+#: meld/dirdiff.py:1305
+#, python-format
+msgid ""
+"Another folder with the same name already exists in “%s”.\n"
+"If you replace the existing folder, all files in it will be lost."
+msgstr ""
+"“%s” içində eyni adlı başqa qovluq artıq mövcuddur.\n"
+"Mövcud qovluğu əvəz etsəniz, içindəki bütün fayllar itəcək."
+
+#: meld/dirdiff.py:1320
+msgid "Error copying file"
+msgstr "Faylı kopyalayarkən xəta"
+
+#: meld/dirdiff.py:1321
+#, python-brace-format
+msgid ""
+"Couldn’t copy {source}\n"
+"to {dest}.\n"
+"\n"
+"{error}"
+msgstr ""
+"{source}\n"
+"{dest} yerinə kopyalana bilmədi.\n"
+"\n"
+"{error}"
+
+#: meld/dirdiff.py:1359 meld/vcview.py:829
+#, python-brace-format
+msgid "Error deleting {}"
+msgstr "{} silərkən xəta"
+
+#: meld/dirdiff.py:1922
+msgid "No folder"
+msgstr "Qovluq yoxdur"
+
+#: meld/dirdiff.py:1935
+msgid "Folder comparison:"
+msgstr "Qovluq müqayisəsi:"
+
+#: meld/externalhelpers.py:127
+msgid "Failed to launch custom editor"
+msgstr "Fərdi redaktoru işə salmaq mümkün olmadı"
+
+#: meld/externalhelpers.py:137
+msgid "Unsupported file type"
+msgstr "Dəstəklənməyən fayl növü"
+
+#: meld/externalhelpers.py:139
+#, python-brace-format
+msgid "External opening of files of type “{file_type}” is not supported"
+msgstr "“{file_type}” növlü faylların kənarda açılması dəstəklənmir"
+
+#: meld/filediff.py:1252
+msgid "Comparison results will be inaccurate"
+msgstr "Müqayisənin nəticələri dəqiq olmayacaq"
+
+#: meld/filediff.py:1254
+msgid "A filter changed the number of lines in the file, which is unsupported. The comparison will not be accurate."
+msgstr "Süzgəc fayldakı sətirlərin sayını dəyişdi, bu isə dəstəklənmir. Müqayisə dəqiq olmayacaq."
+
+#: meld/filediff.py:1296
+msgid "Mark conflict as resolved?"
+msgstr "Ziddiyyət həll edilmiş kimi işarələnsin?"
+
+#: meld/filediff.py:1298
+msgid "If the conflict was resolved successfully, you may mark it as resolved now."
+msgstr "Ziddiyyət uğurla həll edilibsə, onu indi həll edilmiş kimi işarələyə bilərsiniz."
+
+#: meld/filediff.py:1302
+msgid "Cancel"
+msgstr "İmtina et"
+
+#: meld/filediff.py:1303
+msgid "Mark _Resolved"
+msgstr "Həll edilmiş kimi _işarələ"
+
+#: meld/filediff.py:1582 meld/imagediff.py:251
+msgid "File comparison:"
+msgstr "Fayl müqayisəsi:"
+
+#: meld/filediff.py:1728
+#, python-brace-format
+msgid ""
+"Line {line_number} exceeded maximum line length ({line_length} > {LINE_LENGTH_LIMIT}).\n"
+"\n"
+"Loading files with very long lines may make Meld slow or unresponsive."
+msgstr ""
+"{line_number} sətri ən böyük sətir uzunluğunu keçir ({line_length} > {LINE_LENGTH_LIMIT}).\n"
+"\n"
+"Çox uzun sətirli faylları yükləmək Meld-i yavaşlada və ya cavabsız edə bilər."
+
+#: meld/filediff.py:1778
+#, python-format
+msgid "There was a problem opening the file “%s”."
+msgstr "“%s” faylı açılarkən problem yarandı."
+
+#: meld/filediff.py:1805
+#, python-format
+msgid "File %s appears to be a binary file."
+msgstr "%s faylı binar fayla oxşayır."
+
+#: meld/filediff.py:1806
+msgid "Do you want to open the file using the default application?"
+msgstr "Faylı standart tətbiqlə açmaq istəyirsiniz?"
+
+#: meld/filediff.py:1811
+msgid "Open"
+msgstr "Aç"
+
+#: meld/filediff.py:1916
+#, python-format
+msgid "File %s has changed on disk"
+msgstr "%s faylı diskdə dəyişdi"
+
+#: meld/filediff.py:1917
+msgid "Do you want to reload the file?"
+msgstr "Faylı yenidən yükləmək istəyirsiniz?"
+
+#: meld/filediff.py:1922
+msgid "_Reload"
+msgstr "_Yenilə"
+
+#: meld/filediff.py:2124
+#, python-brace-format
+msgid "File {} is being compared to itself"
+msgstr "{} faylı özü ilə müqayisə edilir"
+
+#: meld/filediff.py:2135
+msgid "Files are identical"
+msgstr "Fayllar eynidir"
+
+#: meld/filediff.py:2149
+msgid "Text filters are being used, and may be masking differences between files. Would you like to compare the unfiltered files?"
+msgstr "Mətn süzgəclərindən istifadə olunur və onlar fayllar arasındakı fərqləri gizlədə bilər. Süzgəcsiz faylları müqayisə etmək istəyirsiniz?"
+
+#: meld/filediff.py:2155
+msgid "Files differ in line endings only"
+msgstr "Fayllar yalnız sətir sonları ilə fərqlənir"
+
+#: meld/filediff.py:2157
+#, python-format
+msgid ""
+"Files are identical except for differing line endings:\n"
+"%s"
+msgstr ""
+"Fərqli sətir sonları istisna olmaqla fayllar eynidir:\n"
+"%s"
+
+#: meld/filediff.py:2177
+msgid "Show without filters"
+msgstr "Süzgəcsiz göstər"
+
+#: meld/filediff.py:2196
+msgid "Change highlighting incomplete"
+msgstr "Dəyişikliklərin vurğulanması natamamdır"
+
+#: meld/filediff.py:2198
+msgid "Some changes were not highlighted because they were too large. You can force Meld to take longer to highlight larger changes, though this may be slow."
+msgstr "Bəzi dəyişikliklər çox böyük olduğu üçün vurğulanmadı. Meld-i daha böyük dəyişiklikləri vurğulamağa daha çox vaxt ayırmağa məcbur edə bilərsiniz, amma bu, yavaş ola bilər."
+
+#: meld/filediff.py:2207
+msgid "Keep highlighting"
+msgstr "Vurğulamağa davam et"
+
+#: meld/filediff.py:2209
+msgid "_Keep highlighting"
+msgstr "Vurğulamağa _davam et"
+
+#: meld/filediff.py:2231
+msgid "_Load anyway"
+msgstr "Yenə də _yüklə"
+
+#: meld/filediff.py:2242
+msgid "Saving failed"
+msgstr "Saxlamaq mümkün olmadı"
+
+#: meld/filediff.py:2244
+msgid "Please consider copying any critical changes to another program or file to avoid data loss."
+msgstr "Verilən itkisinin qarşısını almaq üçün vacib dəyişiklikləri başqa proqrama və ya fayla kopyalayın."
+
+#: meld/filediff.py:2253
+msgid "Save Left Pane As"
+msgstr "Sol paneli fərqli saxla"
+
+#: meld/filediff.py:2255
+msgid "Save Middle Pane As"
+msgstr "Orta paneli fərqli saxla"
+
+#: meld/filediff.py:2257
+msgid "Save Right Pane As"
+msgstr "Sağ paneli fərqli saxla"
+
+#: meld/filediff.py:2278
+#, python-format
+msgid "File %s has changed on disk since it was opened"
+msgstr "%s faylı açılandan sonra diskdə dəyişib"
+
+#: meld/filediff.py:2281
+msgid "If you save it, any external changes will be lost."
+msgstr "Onu saxlasanız, bütün xarici dəyişikliklər itəcək."
+
+#: meld/filediff.py:2285
+msgid "Save Anyway"
+msgstr "Yenə də saxla"
+
+#: meld/filediff.py:2286
+msgid "Don’t Save"
+msgstr "Saxlama"
+
+#: meld/filediff.py:2324
+#, python-brace-format
+msgid "File “{}” contains characters that can’t be encoded using its current encoding “{}”."
+msgstr "“{}” faylında cari “{}” kodlaşdırması ilə kodlaşdırıla bilməyən simvollar var."
+
+#: meld/filediff.py:2328 meld/patchdialog.py:127
+#, python-format
+msgid ""
+"Couldn’t save file due to:\n"
+"%s"
+msgstr ""
+"Faylı saxlamaq mümkün olmadı, səbəb:\n"
+"%s"
+
+#: meld/filediff.py:2331 meld/patchdialog.py:126
+#, python-format
+msgid "Could not save file %s."
+msgstr "%s faylını saxlamaq mümkün olmadı."
+
+#: meld/filediff.py:2749
+msgid "Live comparison updating disabled"
+msgstr "Müqayisənin canlı yenilənməsi deaktivdir"
+
+#: meld/filediff.py:2751
+msgid "Live updating of comparisons is disabled when synchronization points are active. You can still manually refresh the comparison, and live updates will resume when synchronization points are cleared."
+msgstr "Eyniləşdirmə nöqtələri aktiv olanda müqayisələrin canlı yenilənməsi deaktiv olur. Müqayisəni yenə də əllə yeniləyə bilərsiniz, eyniləşdirmə nöqtələri təmizlənəndə canlı yeniləmə davam edəcək."
+
+#: meld/filediff.py:2791
+msgid "Can't swap unsaved files"
+msgstr "Saxlanılmamış faylları dəyişmək olmur"
+
+#: meld/filediff.py:2792
+msgid "Files must be saved to disk before swapping panes."
+msgstr "Panelləri dəyişməzdən əvvəl fayllar diskdə saxlanılmalıdır."
+
+#: meld/filediff.py:2798
+msgid "Can't swap version control comparisons"
+msgstr "Versiya idarəetməsi müqayisələrini dəyişmək olmur"
+
+#: meld/filediff.py:2799
+msgid "Swapping panes is not supported in version control mode."
+msgstr "Versiya idarəetməsi rejimində panellərin dəyişdirilməsi dəstəklənmir."
+
+#: meld/iohelpers.py:43
+msgid "Deleting remote folders is not supported"
+msgstr "Uzaq qovluqların silinməsi dəstəklənmir"
+
+#: meld/iohelpers.py:45
+msgid "Not a file or directory"
+msgstr "Fayl və ya kataloq deyil"
+
+#: meld/iohelpers.py:65
+msgid "Delete Permanently?"
+msgstr "Həmişəlik silinsin?"
+
+#: meld/iohelpers.py:67
+#, python-brace-format
+msgid "“{}” can’t be put in the trash. Do you want to delete it permanently?"
+msgstr "“{}” zibil qutusuna atıla bilmir. Onu həmişəlik silmək istəyirsiniz?"
+
+#: meld/iohelpers.py:71
+msgid "_Delete Permanently"
+msgstr "Həmişəlik _sil"
+
+#: meld/meldapp.py:121
+msgid "translator-credits"
+msgstr "Ramal Rahimov <jhonaluman@gmail.com>, 2026"
+
+#: meld/meldapp.py:173
+msgid "wrong number of arguments supplied to --diff"
+msgstr "--diff seçiminə verilən arqumentlərin sayı yanlışdır"
+
+#: meld/meldapp.py:179
+msgid "Start with an empty window"
+msgstr "Boş pəncərə ilə başla"
+
+#: meld/meldapp.py:181 meld/meldapp.py:185
+msgid "file"
+msgstr "fayl"
+
+#: meld/meldapp.py:181 meld/meldapp.py:189
+msgid "folder"
+msgstr "qovluq"
+
+#: meld/meldapp.py:182
+msgid "Start a version control comparison"
+msgstr "Versiya idarəetməsi müqayisəsi başlat"
+
+#: meld/meldapp.py:186
+msgid "Start a 2- or 3-way file comparison"
+msgstr "2 və ya 3-tərəfli fayl müqayisəsi başlat"
+
+#: meld/meldapp.py:190
+msgid "Start a 2- or 3-way folder comparison"
+msgstr "2 və ya 3-tərəfli qovluq müqayisəsi başlat"
+
+#: meld/meldapp.py:197
+msgid ""
+"\n"
+"\n"
+"For file comparisons, the special argument @blank may be used instead of\n"
+"a <file> argument to create a blank pane."
+msgstr ""
+"\n"
+"\n"
+"Fayl müqayisələrində boş panel yaratmaq üçün <fayl> arqumenti əvəzinə\n"
+"xüsusi @blank arqumentindən istifadə etmək olar."
+
+#: meld/meldapp.py:241
+#, python-format
+msgid "Error: %s\n"
+msgstr "Xəta: %s\n"
+
+#: meld/meldapp.py:248
+msgid "Meld is a file and directory comparison tool."
+msgstr "Meld fayl və kataloq müqayisə alətidir."
+
+#: meld/meldapp.py:256
+msgid "Set label to use instead of file name"
+msgstr "Fayl adı əvəzinə istifadə olunacaq etiketi təyin et"
+
+#: meld/meldapp.py:263
+msgid "Open a new tab in an already running instance"
+msgstr "Artıq işləyən nüsxədə yeni vərəqə aç"
+
+#: meld/meldapp.py:270
+msgid "Automatically compare all differing files on startup"
+msgstr "Başlanğıcda fərqlənən bütün faylları avtomatik müqayisə et"
+
+#: meld/meldapp.py:273
+msgid "Ignored for compatibility"
+msgstr "Uyğunluq üçün nəzərə alınmır"
+
+#: meld/meldapp.py:282
+msgid "Set the target file for saving a merge result"
+msgstr "Birləşdirmə nəticəsini saxlamaq üçün hədəf faylı təyin et"
+
+#: meld/meldapp.py:289
+msgid "Automatically merge files"
+msgstr "Faylları avtomatik birləşdir"
+
+#: meld/meldapp.py:298
+msgid "Load a saved comparison from a Meld comparison file"
+msgstr "Saxlanılmış müqayisəni Meld müqayisə faylından yüklə"
+
+#: meld/meldapp.py:307
+msgid "Create a diff tab for the supplied files or folders"
+msgstr "Verilmiş fayllar və ya qovluqlar üçün müqayisə vərəqəsi yarat"
+
+#: meld/meldapp.py:328
+#, python-format
+msgid "too many arguments (wanted 0-3, got %d)"
+msgstr "həddən çox arqument (0-3 gözlənilirdi, %d alındı)"
+
+#: meld/meldapp.py:330
+msgid "can’t auto-merge less than 3 files"
+msgstr "3-dən az faylı avtomatik birləşdirmək olmur"
+
+#: meld/meldapp.py:332
+msgid "can’t auto-merge directories"
+msgstr "kataloqları avtomatik birləşdirmək olmur"
+
+#: meld/meldapp.py:365
+msgid "Error reading saved comparison file"
+msgstr "Saxlanılmış müqayisə faylını oxuyarkən xəta"
+
+#: meld/meldapp.py:396
+#, python-format
+msgid "invalid path or URI “%s”"
+msgstr "yararsız yol və ya URI: “%s”"
+
+#: meld/meldapp.py:405
+#, python-brace-format
+msgid "remote folder “{}” not supported"
+msgstr "“{}” uzaq qovluğu dəstəklənmir"
+
+#. TRANSLATORS: This is the label of a new, currently-unnamed file.
+#: meld/meldbuffer.py:125
+msgid "<unnamed>"
+msgstr "<adsız>"
+
+#: meld/meldwindow.py:139
+msgid "Filename"
+msgstr "Fayl adı"
+
+#: meld/meldwindow.py:375
+#, python-format
+msgid "Need three files to auto-merge, got: %r"
+msgstr "Avtomatik birləşdirmə üçün üç fayl lazımdır, alındı: %r"
+
+#: meld/meldwindow.py:404
+msgid "Cannot compare a mixture of files and directories"
+msgstr "Fayl və kataloqları qarışıq müqayisə etmək olmur"
+
+#: meld/meldwindow.py:448
+msgid "Failed to mount archive"
+msgstr "Arxivi qoşmaq mümkün olmadı"
+
+#: meld/meldwindow.py:449
+#, python-brace-format
+msgid "Error mounting archive {uri}: {error}"
+msgstr "{uri} arxivini qoşarkən xəta: {error}"
+
+#: meld/meldwindow.py:510
+msgid "Cannot compare a non-existent file"
+msgstr "Mövcud olmayan faylı müqayisə etmək olmur"
+
+#: meld/misc.py:101
+#, python-brace-format
+msgid ""
+"{}\n"
+"\n"
+"Meld encountered a critical error while running:\n"
+"{}"
+msgstr ""
+"{}\n"
+"\n"
+"Meld işləyərkən kritik xətaya rast gəldi:\n"
+"{}"
+
+#: meld/misc.py:153
+msgid "[None]"
+msgstr "[Heç biri]"
+
+#: meld/preferences.py:40
+msgid "label"
+msgstr "etiket"
+
+#: meld/preferences.py:40
+msgid "pattern"
+msgstr "şablon"
+
+#: meld/preferences.py:194
+msgid "Never"
+msgstr "Heç vaxt"
+
+#: meld/preferences.py:195
+msgid "At Spaces"
+msgstr "Boşluqlarda"
+
+#: meld/preferences.py:196
+msgid "Anywhere"
+msgstr "İstənilən yerdə"
+
+#: meld/preferences.py:202
+msgid "Follow System"
+msgstr "Sistemə uyğunlaş"
+
+#: meld/preferences.py:203
+msgid "Light"
+msgstr "Açıq"
+
+#: meld/preferences.py:204
+msgid "Dark"
+msgstr "Tünd"
+
+#: meld/preferences.py:210
+msgid "Tab"
+msgstr "Tab"
+
+#: meld/preferences.py:211
+msgid "Spaces"
+msgstr "Boşluqlar"
+
+#: meld/preferences.py:217
+msgid "1ns (ext4)"
+msgstr "1ns (ext4)"
+
+#: meld/preferences.py:218
+msgid "100ns (NTFS)"
+msgstr "100ns (NTFS)"
+
+#: meld/preferences.py:219
+msgid "1s (ext2/ext3)"
+msgstr "1s (ext2/ext3)"
+
+#: meld/preferences.py:220
+msgid "2s (VFAT)"
+msgstr "2s (VFAT)"
+
+#: meld/preferences.py:221
+msgid "Ignore timestamp"
+msgstr "Vaxt möhürünü nəzərə alma"
+
+#: meld/preferences.py:227
+msgid "Left is remote, right is local"
+msgstr "Sol uzaq, sağ yerlidir"
+
+#: meld/preferences.py:228
+msgid "Left is local, right is remote"
+msgstr "Sol yerli, sağ uzaqdır"
+
+#: meld/preferences.py:234
+msgid "Remote, merge, local"
+msgstr "Uzaq, birləşdirmə, yerli"
+
+#: meld/preferences.py:235
+msgid "Local, merge, remote"
+msgstr "Yerli, birləşdirmə, uzaq"
+
+#: meld/recent.py:109
+msgid "Version control:"
+msgstr "Versiya idarəetməsi:"
+
+#: meld/style.py:163
+#, python-brace-format
+msgid "Couldn’t find color scheme details for {}; this is a bad install"
+msgstr "{} üçün rəng sxeminin təfərrüatlarını tapmaq mümkün olmadı; quraşdırma xətalıdır"
+
+#: meld/ui/bufferselectors.py:112
+#, python-brace-format
+msgid "{name} ({charset})"
+msgstr "{name} ({charset})"
+
+#: meld/ui/bufferselectors.py:144 meld/ui/bufferselectors.py:152
+msgid "Plain Text"
+msgstr "Sadə mətn"
+
+#: meld/ui/columnlist.py:115
+msgid "Column options"
+msgstr "Sütun seçimləri"
+
+#: meld/ui/pathlabel.py:36
+msgid "Unnamed file"
+msgstr "Adsız fayl"
+
+#. Abbreviation for line, column so that it will fit in the status bar
+#: meld/ui/statusbar.py:112
+#, python-brace-format
+msgid "Ln {line}, Col {column}"
+msgstr "Sət {line}, Süt {column}"
+
+#: meld/ui/statusbar.py:159
+msgid "Line you want to move the cursor to"
+msgstr "Kursoru köçürmək istədiyiniz sətir"
+
+#: meld/ui/vcdialogs.py:58
+msgid "No files will be committed"
+msgstr "Heç bir fayl kommit edilməyəcək"
+
+#. Translators: First element is replaced by translated "%d
+#. unpushed commits", second element is replaced by translated
+#. "%d branches"
+#: meld/vc/git.py:93
+#, python-brace-format
+msgid "{unpushed_commits} in {unpushed_branches}"
+msgstr "{unpushed_branches} daxilində {unpushed_commits}"
+
+#: meld/vc/git.py:95 meld/vc/git.py:107
+#, python-format
+msgid "%d unpushed commit"
+msgid_plural "%d unpushed commits"
+msgstr[0] "ötürülməmiş %d kommit"
+msgstr[1] "ötürülməmiş %d kommit"
+
+#: meld/vc/git.py:99
+#, python-format
+msgid "%d branch"
+msgid_plural "%d branches"
+msgstr[0] "%d budaq"
+msgstr[1] "%d budaq"
+
+#: meld/vc/git.py:373
+#, python-brace-format
+msgid "Mode changed from {old_mode} to {new_mode}"
+msgstr "Rejim {old_mode} yerinə {new_mode} oldu"
+
+#: meld/vc/git.py:382
+msgid "Partially staged"
+msgstr "Qismən hazırlanmış"
+
+#: meld/vc/git.py:382
+msgid "Staged"
+msgstr "Hazırlanmış"
+
+#. Translators: This is the displayed name of a version control system
+#. when no version control system is actually found.
+#: meld/vc/_null.py:37
+msgid "None"
+msgstr "Heç biri"
+
+#: meld/vc/svn.py:204
+#, python-format
+msgid "Rev %s"
+msgstr "Rev %s"
+
+#: meld/vc/_vc.py:72
+msgid "Merged"
+msgstr "Birləşdirilmiş"
+
+#: meld/vc/_vc.py:72
+msgid "Base"
+msgstr "Əsas"
+
+#: meld/vc/_vc.py:72
+msgid "Local"
+msgstr "Yerli"
+
+#: meld/vc/_vc.py:72
+msgid "Remote"
+msgstr "Uzaq"
+
+#: meld/vc/_vc.py:90
+msgid "Error"
+msgstr "Xəta"
+
+#: meld/vc/_vc.py:92
+msgid "Newly added"
+msgstr "Yeni əlavə edilmiş"
+
+#: meld/vc/_vc.py:94
+msgid "Renamed"
+msgstr "Adı dəyişdirilmiş"
+
+#: meld/vc/_vc.py:95
+msgid "Conflict"
+msgstr "Ziddiyyət"
+
+#: meld/vc/_vc.py:96
+msgid "Removed"
+msgstr "Silinmiş"
+
+#: meld/vc/_vc.py:97
+msgid "Missing"
+msgstr "Çatışmır"
+
+#: meld/vc/_vc.py:98
+msgid "Not present"
+msgstr "Mövcud deyil"
+
+#: meld/vc/_vc.py:99
+msgid "Scanning…"
+msgstr "Skan edilir…"
+
+#. Translators: This error message is shown when no
+#. repository of this type is found.
+#: meld/vcview.py:353
+#, python-format
+msgid "%(name)s (not found)"
+msgstr "%(name)s (tapılmadı)"
+
+#. Translators: This error message is shown when a version
+#. control binary isn't installed.
+#: meld/vcview.py:357
+#, python-format
+msgid "%(name)s (%(cmd)s not installed)"
+msgstr "%(name)s (%(cmd)s quraşdırılmayıb)"
+
+#. Translators: This error message is shown when a version
+#. controlled repository is invalid.
+#: meld/vcview.py:361
+#, python-format
+msgid "%(name)s (invalid repository)"
+msgstr "%(name)s (yararsız depo)"
+
+#: meld/vcview.py:375
+msgid "No valid version control system found in this folder"
+msgstr "Bu qovluqda yararlı versiya idarəetmə sistemi tapılmadı"
+
+#: meld/vcview.py:377
+msgid "Choose which version control system to use"
+msgstr "Hansı versiya idarəetmə sistemindən istifadə ediləcəyini seçin"
+
+#. TRANSLATORS: This is the name of the version control
+#. system being used, e.g., "Git" or "Subversion"
+#: meld/vcview.py:438
+#, python-brace-format
+msgid "{vc} comparison:"
+msgstr "{vc} müqayisəsi:"
+
+#. Initial yield so when we add this to our tasks, we don't
+#. create iterators that may be invalidated.
+#: meld/vcview.py:454
+msgid "Scanning repository"
+msgstr "Depo skan edilir"
+
+#: meld/vcview.py:482
+#, python-format
+msgid "Scanning %s"
+msgstr "%s skan edilir"
+
+#: meld/vcview.py:521
+msgid "(Empty)"
+msgstr "(Boş)"
+
+#: meld/vcview.py:566
+#, python-format
+msgid "%s — local"
+msgstr "%s — yerli"
+
+#: meld/vcview.py:567
+#, python-format
+msgid "%s — remote"
+msgstr "%s — uzaq"
+
+#: meld/vcview.py:578
+#, python-format
+msgid "%s (local, merge, remote)"
+msgstr "%s (yerli, birləşdirmə, uzaq)"
+
+#: meld/vcview.py:586
+#, python-format
+msgid "%s (remote, merge, local)"
+msgstr "%s (uzaq, birləşdirmə, yerli)"
+
+#: meld/vcview.py:596
+#, python-format
+msgid "%s — repository"
+msgstr "%s — depo"
+
+#: meld/vcview.py:602
+#, python-format
+msgid "%s (working, repository)"
+msgstr "%s (iş nüsxəsi, depo)"
+
+#: meld/vcview.py:606
+#, python-format
+msgid "%s (repository, working)"
+msgstr "%s (depo, iş nüsxəsi)"
+
+#: meld/vcview.py:795
+msgid "Remove folder and all its files?"
+msgstr "Qovluq və bütün faylları silinsin?"
+
+#: meld/vcview.py:797
+msgid "This will remove all selected files and folders, and all files within any selected folders, from version control."
+msgstr "Bu, bütün seçilmiş fayl və qovluqları, həmçinin seçilmiş qovluqlardakı bütün faylları versiya idarəetməsindən siləcək."
